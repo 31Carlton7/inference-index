@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "pages": [
     {
       "provider": "together",
@@ -278,7 +278,8 @@
       "provider": "novita",
       "page": "data_policy",
       "url": "https://trust.novita.ai/faq",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-11-27"
     },
     {
       "provider": "novita",
