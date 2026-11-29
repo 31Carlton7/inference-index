@@ -1,0 +1,112 @@
+{
+  "entries": [
+    {
+      "date": "2026-11-29",
+      "provider": "novita",
+      "kind": "policy",
+      "field": null,
+      "page": "data_policy",
+      "before": "",
+      "after": "What data do you collect, and for how long is it retained?\nCopy link for FAQ: What data do you collect, and for how long is it retained?",
+      "source": "https://trust.novita.ai/faq",
+      "snapshot_before": "data/snapshots/novita/data_policy/2026-11-27.txt",
+      "snapshot_after": "data/snapshots/novita/data_policy/2026-11-29.txt"
+    },
+    {
+      "date": "2026-11-29",
+      "provider": "novita",
+      "kind": "policy",
+      "field": null,
+      "page": "data_policy",
+      "before": "What data do you collect, and for how long is it retained?\nCopy link for FAQ: What data do you collect, and for how long is it retained?",
+      "after": "",
+      "source": "https://trust.novita.ai/faq",
+      "snapshot_before": "data/snapshots/novita/data_policy/2026-11-27.txt",
+      "snapshot_after": "data/snapshots/novita/data_policy/2026-11-29.txt"
+    },
+    {
+      "date": "2026-11-29",
+      "provider": "novita",
+      "kind": "policy",
+      "field": null,
+      "page": "data_policy",
+      "before": "",
+      "after": "For clarity, this commitment applies solely to Novita AI’s own processing of your content in connection with Novita-Managed Models. It does not apply to your content submitted to, or processed through, Third-Party APIs, which is subject to the applicable Model Terms and the relevant third-party provider’s own policies. A list of Third-Party APIs and links to the applicable Model Terms is maintained at https://novita.ai/models and may be updated from time to time.",
+      "source": "https://trust.novita.ai/faq",
+      "snapshot_before": "data/snapshots/novita/data_policy/2026-11-27.txt",
+      "snapshot_after": "data/snapshots/novita/data_policy/2026-11-29.txt"
+    },
+    {
+      "date": "2026-11-29",
+      "provider": "novita",
+      "kind": "policy",
+      "field": null,
+      "page": "data_policy",
+      "before": "Who owns the inputs and outputs submitted via the API?\nYou retain full ownership of all inputs you submit and all outputs you receive through our API. We only retain the rights necessary to deliver the service, comply with applicable law, and enforce our Terms of Service.\nAny content you generate using our API remains your intellectual property.\nhttps://trust.novita.ai/faq?s=zrm7o0lc864m40io4a98cj",
+      "after": "",
+      "source": "https://trust.novita.ai/faq",
+      "snapshot_before": "data/snapshots/novita/data_policy/2026-11-27.txt",
+      "snapshot_after": "data/snapshots/novita/data_policy/2026-11-29.txt"
+    },
+    {
+      "date": "2026-11-29",
+      "provider": "novita",
+      "kind": "policy",
+      "field": null,
+      "page": "data_policy",
+      "before": "",
+      "after": "Who owns the inputs and outputs submitted via the API?\nYou retain full ownership of all inputs you submit and all outputs you receive through our API. We only retain the rights necessary to deliver the service, comply with applicable law, and enforce our Terms of Service.\nAny content you generate using our API remains your intellectual property.\nhttps://trust.novita.ai/faq?s=zrm7o0lc864m40io4a98cj",
+      "source": "https://trust.novita.ai/faq",
+      "snapshot_before": "data/snapshots/novita/data_policy/2026-11-27.txt",
+      "snapshot_after": "data/snapshots/novita/data_policy/2026-11-29.txt"
+    },
+    {
+      "date": "2026-11-29",
+      "provider": "novita",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "",
+      "after": "What data do you collect, and for how long is it retained?",
+      "source": "https://trust.novita.ai/",
+      "snapshot_before": "data/snapshots/novita/trust/2026-11-19.txt",
+      "snapshot_after": "data/snapshots/novita/trust/2026-11-29.txt"
+    },
+    {
+      "date": "2026-11-29",
+      "provider": "novita",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "What data do you collect, and for how long is it retained?",
+      "after": "",
+      "source": "https://trust.novita.ai/",
+      "snapshot_before": "data/snapshots/novita/trust/2026-11-19.txt",
+      "snapshot_after": "data/snapshots/novita/trust/2026-11-29.txt"
+    },
+    {
+      "date": "2026-11-29",
+      "provider": "novita",
+      "kind": "policy",
+      "field": null,
+      "page": "subprocessors",
+      "before": "1-10 of 14 results",
+      "after": "1-10 of 15 results",
+      "source": "https://trust.novita.ai/subprocessors",
+      "snapshot_before": "data/snapshots/novita/subprocessors/2026-11-26.txt",
+      "snapshot_after": "data/snapshots/novita/subprocessors/2026-11-29.txt"
+    },
+    {
+      "date": "2026-11-29",
+      "provider": "novita",
+      "kind": "policy",
+      "field": null,
+      "page": "subprocessors",
+      "before": "",
+      "after": "Alibaba Cloud\nInfrastructure Provider\nalibabacloud.com",
+      "source": "https://trust.novita.ai/subprocessors",
+      "snapshot_before": "data/snapshots/novita/subprocessors/2026-11-26.txt",
+      "snapshot_after": "data/snapshots/novita/subprocessors/2026-11-29.txt"
+    }
+  ]
+}

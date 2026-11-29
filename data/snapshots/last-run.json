@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "pages": [
     {
       "provider": "together",
@@ -278,8 +278,7 @@
       "provider": "novita",
       "page": "data_policy",
       "url": "https://trust.novita.ai/faq",
-      "result": "unchanged",
-      "latest": "2026-11-27"
+      "result": "changed"
     },
     {
       "provider": "novita",
@@ -292,15 +291,13 @@
       "provider": "novita",
       "page": "trust",
       "url": "https://trust.novita.ai/",
-      "result": "unchanged",
-      "latest": "2026-11-19"
+      "result": "changed"
     },
     {
       "provider": "novita",
       "page": "subprocessors",
       "url": "https://trust.novita.ai/subprocessors",
-      "result": "unchanged",
-      "latest": "2026-11-26"
+      "result": "changed"
     },
     {
       "provider": "sambanova",
