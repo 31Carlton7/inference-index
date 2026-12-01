@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-12-01",
   "pages": [
     {
       "provider": "together",
@@ -12,8 +12,7 @@
       "provider": "together",
       "page": "data_policy",
       "url": "https://docs.together.ai/docs/privacy-and-security",
-      "result": "unchanged",
-      "latest": "2026-11-24"
+      "result": "changed"
     },
     {
       "provider": "together",
@@ -145,15 +144,13 @@
       "provider": "cerebras",
       "page": "privacy",
       "url": "https://www.cerebras.ai/privacy-policy",
-      "result": "unchanged",
-      "latest": "2026-11-18"
+      "result": "changed"
     },
     {
       "provider": "cerebras",
       "page": "terms",
       "url": "https://www.cerebras.ai/terms-of-service",
-      "result": "unchanged",
-      "latest": "2026-11-18"
+      "result": "changed"
     },
     {
       "provider": "cerebras",
@@ -180,8 +177,7 @@
       "provider": "amazon-bedrock",
       "page": "terms",
       "url": "https://aws.amazon.com/service-terms/",
-      "result": "unchanged",
-      "latest": "2026-11-24"
+      "result": "changed"
     },
     {
       "provider": "amazon-bedrock",
@@ -243,8 +239,7 @@
       "provider": "azure-ai-foundry",
       "page": "terms",
       "url": "https://www.microsoft.com/licensing/terms/productoffering/MicrosoftAzure/MCA",
-      "result": "unchanged",
-      "latest": "2026-11-18"
+      "result": "changed"
     },
     {
       "provider": "azure-ai-foundry",
@@ -278,7 +273,8 @@
       "provider": "novita",
       "page": "data_policy",
       "url": "https://trust.novita.ai/faq",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-11-29"
     },
     {
       "provider": "novita",
@@ -291,13 +287,15 @@
       "provider": "novita",
       "page": "trust",
       "url": "https://trust.novita.ai/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-11-29"
     },
     {
       "provider": "novita",
       "page": "subprocessors",
       "url": "https://trust.novita.ai/subprocessors",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-11-29"
     },
     {
       "provider": "sambanova",
@@ -380,8 +378,7 @@
       "provider": "baseten",
       "page": "data_policy",
       "url": "https://docs.baseten.co/security",
-      "result": "unchanged",
-      "latest": "2026-11-24"
+      "result": "changed"
     },
     {
       "provider": "baseten",
@@ -443,8 +440,7 @@
       "provider": "cloudflare-workers-ai",
       "page": "privacy",
       "url": "https://developers.cloudflare.com/workers-ai/platform/data-usage/",
-      "result": "unchanged",
-      "latest": "2026-11-18"
+      "result": "changed"
     },
     {
       "provider": "cloudflare-workers-ai",
