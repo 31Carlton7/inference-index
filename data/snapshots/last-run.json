@@ -1,23 +1,26 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "pages": [
     {
       "provider": "together",
       "page": "privacy",
       "url": "https://www.together.ai/privacy",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-04"
     },
     {
       "provider": "together",
       "page": "data_policy",
       "url": "https://docs.together.ai/docs/privacy-and-security",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-04"
     },
     {
       "provider": "together",
       "page": "terms",
       "url": "https://www.together.ai/terms-of-service",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-04"
     },
     {
       "provider": "together",
@@ -107,7 +110,8 @@
       "provider": "deepinfra",
       "page": "privacy",
       "url": "https://deepinfra.com/privacy",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-04"
     },
     {
       "provider": "deepinfra",
@@ -120,14 +124,14 @@
       "provider": "deepinfra",
       "page": "terms",
       "url": "https://deepinfra.com/terms",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-04"
     },
     {
       "provider": "deepinfra",
       "page": "trust",
       "url": "https://trust.deepinfra.com/",
-      "result": "unchanged",
-      "latest": "2026-12-03"
+      "result": "changed"
     },
     {
       "provider": "deepinfra",
@@ -168,14 +172,14 @@
       "provider": "amazon-bedrock",
       "page": "data_policy",
       "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-04"
     },
     {
       "provider": "amazon-bedrock",
       "page": "terms",
       "url": "https://aws.amazon.com/service-terms/",
-      "result": "unchanged",
-      "latest": "2026-12-01"
+      "result": "changed"
     },
     {
       "provider": "amazon-bedrock",
@@ -195,7 +199,8 @@
       "provider": "google-vertex-ai",
       "page": "privacy",
       "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/zero-data-retention",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-04"
     },
     {
       "provider": "google-vertex-ai",
@@ -222,7 +227,8 @@
       "provider": "azure-ai-foundry",
       "page": "privacy",
       "url": "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-04"
     },
     {
       "provider": "azure-ai-foundry",
@@ -333,7 +339,8 @@
       "provider": "nebius",
       "page": "privacy",
       "url": "https://docs.nebius.com/legal/privacy",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-04"
     },
     {
       "provider": "nebius",
@@ -360,7 +367,8 @@
       "provider": "nebius",
       "page": "subprocessors",
       "url": "https://docs.nebius.com/legal/sub-processors_tofa",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-04"
     },
     {
       "provider": "baseten",
@@ -373,7 +381,8 @@
       "provider": "baseten",
       "page": "data_policy",
       "url": "https://docs.baseten.co/security",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-04"
     },
     {
       "provider": "baseten",
@@ -386,13 +395,15 @@
       "provider": "baseten",
       "page": "trust",
       "url": "https://trust.baseten.co/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-04"
     },
     {
       "provider": "baseten",
       "page": "subprocessors",
       "url": "https://trust.baseten.co/subprocessors",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-04"
     },
     {
       "provider": "hyperbolic",
@@ -461,19 +472,22 @@
       "provider": "parasail",
       "page": "privacy",
       "url": "https://www.parasail.io/legal/privacy-policy",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-04"
     },
     {
       "provider": "parasail",
       "page": "terms",
       "url": "https://www.parasail.io/legal/terms-of-service",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-04"
     },
     {
       "provider": "parasail",
       "page": "trust",
       "url": "https://www.parasail.io/trust",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-04"
     }
   ]
 }
