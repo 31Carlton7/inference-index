@@ -1,0 +1,16 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-06",
+      "provider": "deepinfra",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "Production Databases Access Restriction",
+      "after": "Multi-factor Authentication",
+      "source": "https://trust.deepinfra.com/",
+      "snapshot_before": "data/snapshots/deepinfra/trust/2026-12-05.txt",
+      "snapshot_after": "data/snapshots/deepinfra/trust/2026-12-06.txt"
+    }
+  ]
+}
