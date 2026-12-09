@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "pages": [
     {
       "provider": "together",
@@ -12,7 +12,8 @@
       "provider": "together",
       "page": "data_policy",
       "url": "https://docs.together.ai/docs/privacy-and-security",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-08"
     },
     {
       "provider": "together",
@@ -32,7 +33,8 @@
       "provider": "together",
       "page": "subprocessors",
       "url": "https://trust.together.ai/subprocessors",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-08"
     },
     {
       "provider": "fireworks",
@@ -129,7 +131,8 @@
       "provider": "deepinfra",
       "page": "trust",
       "url": "https://trust.deepinfra.com/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-08"
     },
     {
       "provider": "deepinfra",
@@ -142,13 +145,15 @@
       "provider": "cerebras",
       "page": "privacy",
       "url": "https://www.cerebras.ai/privacy-policy",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-08"
     },
     {
       "provider": "cerebras",
       "page": "terms",
       "url": "https://www.cerebras.ai/terms-of-service",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-08"
     },
     {
       "provider": "cerebras",
@@ -182,27 +187,27 @@
       "provider": "amazon-bedrock",
       "page": "trust",
       "url": "https://aws.amazon.com/compliance/services-in-scope/",
-      "result": "unchanged",
-      "latest": "2026-11-18"
+      "result": "changed"
     },
     {
       "provider": "amazon-bedrock",
       "page": "subprocessors",
       "url": "https://aws.amazon.com/compliance/sub-processors/",
-      "result": "unchanged",
-      "latest": "2026-11-18"
+      "result": "changed"
     },
     {
       "provider": "google-vertex-ai",
       "page": "privacy",
       "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/zero-data-retention",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-08"
     },
     {
       "provider": "google-vertex-ai",
       "page": "terms",
       "url": "https://cloud.google.com/terms/service-terms",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-08"
     },
     {
       "provider": "google-vertex-ai",
@@ -257,7 +262,8 @@
       "provider": "azure-ai-foundry",
       "page": "audit_scope",
       "url": "https://api.servicetrust.microsoft.com/api/v2/downloadDocuments/7adf2d9e-d7b5-4e71-bad8-713e6a183cf3",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-08"
     },
     {
       "provider": "novita",
@@ -326,7 +332,8 @@
       "provider": "sambanova",
       "page": "subprocessors",
       "url": "https://trust.sambanova.ai/subprocessors",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-08"
     },
     {
       "provider": "nebius",
@@ -367,7 +374,8 @@
       "provider": "baseten",
       "page": "privacy",
       "url": "https://www.baseten.co/privacy-policy/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-08"
     },
     {
       "provider": "baseten",
@@ -380,7 +388,8 @@
       "provider": "baseten",
       "page": "terms",
       "url": "https://www.baseten.co/terms-and-conditions/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-08"
     },
     {
       "provider": "baseten",
