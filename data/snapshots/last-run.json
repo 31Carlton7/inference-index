@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "pages": [
     {
       "provider": "together",
@@ -61,8 +61,7 @@
       "provider": "fireworks",
       "page": "trust",
       "url": "https://trust.fireworks.ai/",
-      "result": "unchanged",
-      "latest": "2026-11-24"
+      "result": "changed"
     },
     {
       "provider": "fireworks",
@@ -131,15 +130,13 @@
       "provider": "deepinfra",
       "page": "trust",
       "url": "https://trust.deepinfra.com/",
-      "result": "unchanged",
-      "latest": "2026-12-08"
+      "result": "changed"
     },
     {
       "provider": "deepinfra",
       "page": "subprocessors",
       "url": "https://trust.deepinfra.com/subprocessors",
-      "result": "unchanged",
-      "latest": "2026-11-18"
+      "result": "changed"
     },
     {
       "provider": "cerebras",
@@ -187,13 +184,15 @@
       "provider": "amazon-bedrock",
       "page": "trust",
       "url": "https://aws.amazon.com/compliance/services-in-scope/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-09"
     },
     {
       "provider": "amazon-bedrock",
       "page": "subprocessors",
       "url": "https://aws.amazon.com/compliance/sub-processors/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-09"
     },
     {
       "provider": "google-vertex-ai",
@@ -206,22 +205,19 @@
       "provider": "google-vertex-ai",
       "page": "terms",
       "url": "https://cloud.google.com/terms/service-terms",
-      "result": "unchanged",
-      "latest": "2026-12-08"
+      "result": "changed"
     },
     {
       "provider": "google-vertex-ai",
       "page": "trust",
       "url": "https://cloud.google.com/security/compliance/services-in-scope",
-      "result": "unchanged",
-      "latest": "2026-11-18"
+      "result": "changed"
     },
     {
       "provider": "google-vertex-ai",
       "page": "subprocessors",
       "url": "https://cloud.google.com/terms/subprocessors",
-      "result": "unchanged",
-      "latest": "2026-11-25"
+      "result": "changed"
     },
     {
       "provider": "azure-ai-foundry",
@@ -269,8 +265,7 @@
       "provider": "novita",
       "page": "privacy",
       "url": "https://novita.ai/legal/privacy-policy",
-      "result": "unchanged",
-      "latest": "2026-11-18"
+      "result": "changed"
     },
     {
       "provider": "novita",
@@ -283,22 +278,19 @@
       "provider": "novita",
       "page": "terms",
       "url": "https://novita.ai/legal/terms-of-service",
-      "result": "unchanged",
-      "latest": "2026-12-02"
+      "result": "changed"
     },
     {
       "provider": "novita",
       "page": "trust",
       "url": "https://trust.novita.ai/",
-      "result": "unchanged",
-      "latest": "2026-11-29"
+      "result": "changed"
     },
     {
       "provider": "novita",
       "page": "subprocessors",
       "url": "https://trust.novita.ai/subprocessors",
-      "result": "unchanged",
-      "latest": "2026-11-29"
+      "result": "changed"
     },
     {
       "provider": "sambanova",
@@ -381,8 +373,7 @@
       "provider": "baseten",
       "page": "data_policy",
       "url": "https://docs.baseten.co/security",
-      "result": "unchanged",
-      "latest": "2026-12-04"
+      "result": "changed"
     },
     {
       "provider": "baseten",
@@ -472,19 +463,22 @@
       "provider": "parasail",
       "page": "privacy",
       "url": "https://www.parasail.io/legal/privacy-policy",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-09"
     },
     {
       "provider": "parasail",
       "page": "terms",
       "url": "https://www.parasail.io/legal/terms-of-service",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-09"
     },
     {
       "provider": "parasail",
       "page": "trust",
       "url": "https://www.parasail.io/trust",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-09"
     }
   ]
 }
