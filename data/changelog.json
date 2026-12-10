@@ -1,6 +1,21 @@
 {
   "entries": [
     {
+      "date": "2026-12-10",
+      "provider": "together",
+      "kind": "price",
+      "model": "glm-5.3",
+      "before": {
+        "input": 1.4,
+        "output": 4.4
+      },
+      "after": {
+        "input": 1.26,
+        "output": 3.96
+      },
+      "source": "https://docs.together.ai/docs/serverless/models.md"
+    },
+    {
       "date": "2026-11-24",
       "provider": "amazon-bedrock",
       "kind": "policy",
