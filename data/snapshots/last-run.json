@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "pages": [
     {
       "provider": "together",
@@ -12,8 +12,7 @@
       "provider": "together",
       "page": "data_policy",
       "url": "https://docs.together.ai/docs/privacy-and-security",
-      "result": "unchanged",
-      "latest": "2026-12-08"
+      "result": "changed"
     },
     {
       "provider": "together",
@@ -40,8 +39,7 @@
       "provider": "fireworks",
       "page": "privacy",
       "url": "https://fireworks.ai/privacy-policy",
-      "result": "unchanged",
-      "latest": "2026-11-18"
+      "result": "changed"
     },
     {
       "provider": "fireworks",
@@ -109,34 +107,33 @@
       "provider": "deepinfra",
       "page": "privacy",
       "url": "https://deepinfra.com/privacy",
-      "result": "unchanged",
-      "latest": "2026-12-04"
+      "result": "changed"
     },
     {
       "provider": "deepinfra",
       "page": "data_policy",
       "url": "https://docs.deepinfra.com/account/data-privacy",
-      "result": "unchanged",
-      "latest": "2026-11-18"
+      "result": "changed"
     },
     {
       "provider": "deepinfra",
       "page": "terms",
       "url": "https://deepinfra.com/terms",
-      "result": "unchanged",
-      "latest": "2026-12-04"
+      "result": "changed"
     },
     {
       "provider": "deepinfra",
       "page": "trust",
       "url": "https://trust.deepinfra.com/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-10"
     },
     {
       "provider": "deepinfra",
       "page": "subprocessors",
       "url": "https://trust.deepinfra.com/subprocessors",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-10"
     },
     {
       "provider": "cerebras",
@@ -205,19 +202,22 @@
       "provider": "google-vertex-ai",
       "page": "terms",
       "url": "https://cloud.google.com/terms/service-terms",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-10"
     },
     {
       "provider": "google-vertex-ai",
       "page": "trust",
       "url": "https://cloud.google.com/security/compliance/services-in-scope",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-10"
     },
     {
       "provider": "google-vertex-ai",
       "page": "subprocessors",
       "url": "https://cloud.google.com/terms/subprocessors",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-10"
     },
     {
       "provider": "azure-ai-foundry",
@@ -265,7 +265,8 @@
       "provider": "novita",
       "page": "privacy",
       "url": "https://novita.ai/legal/privacy-policy",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-10"
     },
     {
       "provider": "novita",
@@ -278,19 +279,22 @@
       "provider": "novita",
       "page": "terms",
       "url": "https://novita.ai/legal/terms-of-service",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-10"
     },
     {
       "provider": "novita",
       "page": "trust",
       "url": "https://trust.novita.ai/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-10"
     },
     {
       "provider": "novita",
       "page": "subprocessors",
       "url": "https://trust.novita.ai/subprocessors",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-10"
     },
     {
       "provider": "sambanova",
@@ -366,28 +370,26 @@
       "provider": "baseten",
       "page": "privacy",
       "url": "https://www.baseten.co/privacy-policy/",
-      "result": "unchanged",
-      "latest": "2026-12-08"
+      "result": "changed"
     },
     {
       "provider": "baseten",
       "page": "data_policy",
       "url": "https://docs.baseten.co/security",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-10"
     },
     {
       "provider": "baseten",
       "page": "terms",
       "url": "https://www.baseten.co/terms-and-conditions/",
-      "result": "unchanged",
-      "latest": "2026-12-08"
+      "result": "changed"
     },
     {
       "provider": "baseten",
       "page": "trust",
       "url": "https://trust.baseten.co/",
-      "result": "unchanged",
-      "latest": "2026-12-04"
+      "result": "changed"
     },
     {
       "provider": "baseten",
