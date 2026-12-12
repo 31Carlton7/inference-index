@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "pages": [
     {
       "provider": "together",
@@ -12,7 +12,8 @@
       "provider": "together",
       "page": "data_policy",
       "url": "https://docs.together.ai/docs/privacy-and-security",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-11"
     },
     {
       "provider": "together",
@@ -39,14 +40,14 @@
       "provider": "fireworks",
       "page": "privacy",
       "url": "https://fireworks.ai/privacy-policy",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-11"
     },
     {
       "provider": "fireworks",
       "page": "data_policy",
       "url": "https://docs.fireworks.ai/guides/security_compliance/data_handling",
-      "result": "unchanged",
-      "latest": "2026-11-25"
+      "result": "changed"
     },
     {
       "provider": "fireworks",
@@ -59,7 +60,8 @@
       "provider": "fireworks",
       "page": "trust",
       "url": "https://trust.fireworks.ai/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-11"
     },
     {
       "provider": "fireworks",
@@ -107,19 +109,22 @@
       "provider": "deepinfra",
       "page": "privacy",
       "url": "https://deepinfra.com/privacy",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-11"
     },
     {
       "provider": "deepinfra",
       "page": "data_policy",
       "url": "https://docs.deepinfra.com/account/data-privacy",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-11"
     },
     {
       "provider": "deepinfra",
       "page": "terms",
       "url": "https://deepinfra.com/terms",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-11"
     },
     {
       "provider": "deepinfra",
@@ -139,15 +144,13 @@
       "provider": "cerebras",
       "page": "privacy",
       "url": "https://www.cerebras.ai/privacy-policy",
-      "result": "unchanged",
-      "latest": "2026-12-08"
+      "result": "changed"
     },
     {
       "provider": "cerebras",
       "page": "terms",
       "url": "https://www.cerebras.ai/terms-of-service",
-      "result": "unchanged",
-      "latest": "2026-12-08"
+      "result": "changed"
     },
     {
       "provider": "cerebras",
@@ -202,8 +205,7 @@
       "provider": "google-vertex-ai",
       "page": "terms",
       "url": "https://cloud.google.com/terms/service-terms",
-      "result": "unchanged",
-      "latest": "2026-12-10"
+      "result": "changed"
     },
     {
       "provider": "google-vertex-ai",
@@ -370,7 +372,8 @@
       "provider": "baseten",
       "page": "privacy",
       "url": "https://www.baseten.co/privacy-policy/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-11"
     },
     {
       "provider": "baseten",
@@ -383,7 +386,8 @@
       "provider": "baseten",
       "page": "terms",
       "url": "https://www.baseten.co/terms-and-conditions/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-11"
     },
     {
       "provider": "baseten",

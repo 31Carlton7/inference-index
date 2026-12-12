@@ -1,0 +1,172 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-12",
+      "provider": "fireworks",
+      "kind": "policy",
+      "field": null,
+      "page": "data_policy",
+      "before": "",
+      "after": "Data Retention Controls",
+      "source": "https://docs.fireworks.ai/guides/security_compliance/data_handling",
+      "snapshot_before": "data/snapshots/fireworks/data_policy/2026-11-25.txt",
+      "snapshot_after": "data/snapshots/fireworks/data_policy/2026-12-12.txt"
+    },
+    {
+      "date": "2026-12-12",
+      "provider": "fireworks",
+      "kind": "policy",
+      "field": null,
+      "page": "data_policy",
+      "before": "Audit & access logs",
+      "after": "Data Retention Controls",
+      "source": "https://docs.fireworks.ai/guides/security_compliance/data_handling",
+      "snapshot_before": "data/snapshots/fireworks/data_policy/2026-11-25.txt",
+      "snapshot_after": "data/snapshots/fireworks/data_policy/2026-12-12.txt"
+    },
+    {
+      "date": "2026-12-12",
+      "provider": "cerebras",
+      "kind": "policy",
+      "field": null,
+      "page": "privacy",
+      "before": "Scala Data Centers to Host Cerebras’ First AI Inference Deployment in Brazil >>",
+      "after": "Inkling 2 Small from Thinking Machine Lab launches on Cerebras at 2,000 tokens per second >>",
+      "source": "https://www.cerebras.ai/privacy-policy",
+      "snapshot_before": "data/snapshots/cerebras/privacy/2026-12-08.txt",
+      "snapshot_after": "data/snapshots/cerebras/privacy/2026-12-12.txt"
+    },
+    {
+      "date": "2026-12-12",
+      "provider": "cerebras",
+      "kind": "policy",
+      "field": null,
+      "page": "terms",
+      "before": "Scala Data Centers to Host Cerebras’ First AI Inference Deployment in Brazil >>",
+      "after": "Inkling 2 Small from Thinking Machine Lab launches on Cerebras at 2,000 tokens per second >>",
+      "source": "https://www.cerebras.ai/terms-of-service",
+      "snapshot_before": "data/snapshots/cerebras/terms/2026-12-08.txt",
+      "snapshot_after": "data/snapshots/cerebras/terms/2026-12-12.txt"
+    },
+    {
+      "date": "2026-12-12",
+      "provider": "google-vertex-ai",
+      "kind": "policy",
+      "field": null,
+      "page": "terms",
+      "before": "33. Gemini for business (formerly Gemini Enterprise) (including Antigravity in Gemini for business), Gemini for government services (formerly Gemini for Government), and Gemini Team.",
+      "after": "33. Gemini for business (formerly Gemini Enterprise) (including Antigravity in Gemini for business) and Gemini for government services (formerly Gemini for Government).",
+      "source": "https://cloud.google.com/terms/service-terms",
+      "snapshot_before": "data/snapshots/google-vertex-ai/terms/2026-12-10.txt",
+      "snapshot_after": "data/snapshots/google-vertex-ai/terms/2026-12-12.txt"
+    },
+    {
+      "date": "2026-12-12",
+      "provider": "google-vertex-ai",
+      "kind": "policy",
+      "field": null,
+      "page": "terms",
+      "before": "through Gemini Team, Gemini for government services and Gemini\nfor business. Customer's use of\nAdditional Products is subject to the Google Terms of Service available at",
+      "after": "through Gemini for government services and Gemini\nfor business. Customer’s use of Antigravity in Team plans in Gemini for business is subject to the terms at https://antigravity.google. Customer's use of\nother Additional Products is subject to the Google Terms of Service available at",
+      "source": "https://cloud.google.com/terms/service-terms",
+      "snapshot_before": "data/snapshots/google-vertex-ai/terms/2026-12-10.txt",
+      "snapshot_after": "data/snapshots/google-vertex-ai/terms/2026-12-12.txt"
+    },
+    {
+      "date": "2026-12-12",
+      "provider": "google-vertex-ai",
+      "kind": "policy",
+      "field": null,
+      "page": "terms",
+      "before": "Google AI Agent functionality available through the Gemini for business\nService and Gemini Team. Customer acknowledges and agrees that\ncertain data governance settings may not be available in the applicable Service\nfor Gemini agent without further assistance from Google, as described in the Documentation.",
+      "after": "Google AI Agent functionality available through Gemini for business. Customer acknowledges and agrees that\ncertain data governance settings may not be available for Gemini agent in certain editions of Gemini for business\nwithout further assistance from Google, as described in the Documentation.",
+      "source": "https://cloud.google.com/terms/service-terms",
+      "snapshot_before": "data/snapshots/google-vertex-ai/terms/2026-12-10.txt",
+      "snapshot_after": "data/snapshots/google-vertex-ai/terms/2026-12-12.txt"
+    },
+    {
+      "date": "2026-12-12",
+      "provider": "google-vertex-ai",
+      "kind": "policy",
+      "field": null,
+      "page": "terms",
+      "before": "use of certain third-party models with Gemini for business Service and Gemini\nTeam. Use of third-party models is subject to the Third-Party Enterprise\nModels terms in these Service Specific Terms.",
+      "after": "use of certain third-party models with Gemini for business.\nUse of third-party models is subject to the Third-Party Enterprise\nModels terms in these Service Specific Terms. Service Level Agreements (SLAs) for the Services (if any) do not apply to any requests using, routed to, or processed by Third-Party Enterprise Models.",
+      "source": "https://cloud.google.com/terms/service-terms",
+      "snapshot_before": "data/snapshots/google-vertex-ai/terms/2026-12-10.txt",
+      "snapshot_after": "data/snapshots/google-vertex-ai/terms/2026-12-12.txt"
+    },
+    {
+      "date": "2026-12-12",
+      "provider": "google-vertex-ai",
+      "kind": "policy",
+      "field": null,
+      "page": "terms",
+      "before": "such as data residency, may not be available in Gemini Team, as described",
+      "after": "such as data residency, may not be available in Team plans in Gemini for business, as described",
+      "source": "https://cloud.google.com/terms/service-terms",
+      "snapshot_before": "data/snapshots/google-vertex-ai/terms/2026-12-10.txt",
+      "snapshot_after": "data/snapshots/google-vertex-ai/terms/2026-12-12.txt"
+    },
+    {
+      "date": "2026-12-12",
+      "provider": "google-vertex-ai",
+      "kind": "policy",
+      "field": null,
+      "page": "terms",
+      "before": "",
+      "after": "e. Team plans in Gemini for business Billing. In Brazil, India, Indonesia, Japan, and South Korea, Customers purchasing Team plans in Gemini for business through Google Workspace may be charged by or receive separate invoices from the applicable Google Workspace entity and Google Cloud Platform entity, listed at\nhttps://cloud.google.com/terms/google-entity.",
+      "source": "https://cloud.google.com/terms/service-terms",
+      "snapshot_before": "data/snapshots/google-vertex-ai/terms/2026-12-10.txt",
+      "snapshot_after": "data/snapshots/google-vertex-ai/terms/2026-12-12.txt"
+    },
+    {
+      "date": "2026-12-12",
+      "provider": "google-vertex-ai",
+      "kind": "policy",
+      "field": null,
+      "page": "terms",
+      "before": "(Last modified December 7, 2026)",
+      "after": "(Last modified December 11, 2026)\nDecember 7, 2026",
+      "source": "https://cloud.google.com/terms/service-terms",
+      "snapshot_before": "data/snapshots/google-vertex-ai/terms/2026-12-10.txt",
+      "snapshot_after": "data/snapshots/google-vertex-ai/terms/2026-12-12.txt"
+    },
+    {
+      "date": "2026-12-12",
+      "provider": "baseten",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "",
+      "after": "Baseten_PCI_Shared_Responsibility_Matrix.xlsx",
+      "source": "https://trust.baseten.co/",
+      "snapshot_before": "data/snapshots/baseten/trust/2026-12-11.txt",
+      "snapshot_after": "data/snapshots/baseten/trust/2026-12-12.txt"
+    },
+    {
+      "date": "2026-12-12",
+      "provider": "baseten",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "",
+      "after": "ZDR Audit Report\nGeneral\n· Published Fri, Dec 11, 2026\nBaseten recently completed an audit on our Zero Data Retention controls of our Model APIs product, with a third-party report available on our Trust Center. For more details, please visit our blog postOpens in new tab.",
+      "source": "https://trust.baseten.co/",
+      "snapshot_before": "data/snapshots/baseten/trust/2026-12-11.txt",
+      "snapshot_after": "data/snapshots/baseten/trust/2026-12-12.txt"
+    },
+    {
+      "date": "2026-12-12",
+      "provider": "baseten",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "Sub-Processor Update\nGeneral\n· Published Tue, Oct 20, 2026\nWe are adding the following entity to our list of subprocessors: Datasection. Datasection will be used for cloud compute.\nFor the full list of subprocessors and their locations, refer to the Subprocessor section on the Trust Center. If you have any questions about these changes, please reach out at privacy@baseten.co.\nRead moreRead more about Sub-Processor Update",
+      "after": "",
+      "source": "https://trust.baseten.co/",
+      "snapshot_before": "data/snapshots/baseten/trust/2026-12-11.txt",
+      "snapshot_after": "data/snapshots/baseten/trust/2026-12-12.txt"
+    }
+  ]
+}
