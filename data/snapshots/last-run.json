@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "pages": [
     {
       "provider": "together",
@@ -47,7 +47,8 @@
       "provider": "fireworks",
       "page": "data_policy",
       "url": "https://docs.fireworks.ai/guides/security_compliance/data_handling",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-12"
     },
     {
       "provider": "fireworks",
@@ -130,8 +131,7 @@
       "provider": "deepinfra",
       "page": "trust",
       "url": "https://trust.deepinfra.com/",
-      "result": "unchanged",
-      "latest": "2026-12-10"
+      "result": "changed"
     },
     {
       "provider": "deepinfra",
@@ -144,13 +144,15 @@
       "provider": "cerebras",
       "page": "privacy",
       "url": "https://www.cerebras.ai/privacy-policy",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-12"
     },
     {
       "provider": "cerebras",
       "page": "terms",
       "url": "https://www.cerebras.ai/terms-of-service",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-12"
     },
     {
       "provider": "cerebras",
@@ -205,7 +207,8 @@
       "provider": "google-vertex-ai",
       "page": "terms",
       "url": "https://cloud.google.com/terms/service-terms",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-12"
     },
     {
       "provider": "google-vertex-ai",
@@ -393,7 +396,8 @@
       "provider": "baseten",
       "page": "trust",
       "url": "https://trust.baseten.co/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-12"
     },
     {
       "provider": "baseten",
