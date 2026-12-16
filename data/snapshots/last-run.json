@@ -5,8 +5,7 @@
       "provider": "together",
       "page": "privacy",
       "url": "https://www.together.ai/privacy",
-      "result": "unchanged",
-      "latest": "2026-12-04"
+      "result": "changed"
     },
     {
       "provider": "together",
@@ -19,8 +18,7 @@
       "provider": "together",
       "page": "terms",
       "url": "https://www.together.ai/terms-of-service",
-      "result": "unchanged",
-      "latest": "2026-12-04"
+      "result": "changed"
     },
     {
       "provider": "together",
@@ -40,13 +38,13 @@
       "provider": "fireworks",
       "page": "privacy",
       "url": "https://fireworks.ai/privacy-policy",
-      "result": "changed"
+      "result": "already taken today"
     },
     {
       "provider": "fireworks",
       "page": "data_policy",
       "url": "https://docs.fireworks.ai/guides/security_compliance/data_handling",
-      "result": "changed"
+      "result": "already taken today"
     },
     {
       "provider": "fireworks",
@@ -206,31 +204,31 @@
       "provider": "google-vertex-ai",
       "page": "terms",
       "url": "https://cloud.google.com/terms/service-terms",
-      "result": "changed"
+      "result": "already taken today"
     },
     {
       "provider": "google-vertex-ai",
       "page": "trust",
       "url": "https://cloud.google.com/security/compliance/services-in-scope",
-      "result": "changed"
+      "result": "already taken today"
     },
     {
       "provider": "google-vertex-ai",
       "page": "subprocessors",
       "url": "https://cloud.google.com/terms/subprocessors",
-      "result": "changed"
+      "result": "already taken today"
     },
     {
       "provider": "azure-ai-foundry",
       "page": "privacy",
       "url": "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy",
-      "result": "changed"
+      "result": "already taken today"
     },
     {
       "provider": "azure-ai-foundry",
       "page": "data_policy",
       "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/abuse-monitoring",
-      "result": "changed"
+      "result": "already taken today"
     },
     {
       "provider": "azure-ai-foundry",
@@ -243,7 +241,7 @@
       "provider": "azure-ai-foundry",
       "page": "trust",
       "url": "https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-soc-2",
-      "result": "changed"
+      "result": "already taken today"
     },
     {
       "provider": "azure-ai-foundry",
@@ -263,8 +261,7 @@
       "provider": "novita",
       "page": "privacy",
       "url": "https://novita.ai/legal/privacy-policy",
-      "result": "unchanged",
-      "latest": "2026-12-10"
+      "result": "changed"
     },
     {
       "provider": "novita",
@@ -277,8 +274,7 @@
       "provider": "novita",
       "page": "terms",
       "url": "https://novita.ai/legal/terms-of-service",
-      "result": "unchanged",
-      "latest": "2026-12-10"
+      "result": "changed"
     },
     {
       "provider": "novita",
@@ -333,8 +329,7 @@
       "provider": "nebius",
       "page": "privacy",
       "url": "https://docs.nebius.com/legal/privacy",
-      "result": "unchanged",
-      "latest": "2026-12-15"
+      "result": "changed"
     },
     {
       "provider": "nebius",
@@ -361,8 +356,7 @@
       "provider": "nebius",
       "page": "subprocessors",
       "url": "https://docs.nebius.com/legal/sub-processors_tofa",
-      "result": "unchanged",
-      "latest": "2026-12-04"
+      "result": "changed"
     },
     {
       "provider": "baseten",
@@ -375,8 +369,7 @@
       "provider": "baseten",
       "page": "data_policy",
       "url": "https://docs.baseten.co/security",
-      "result": "unchanged",
-      "latest": "2026-12-10"
+      "result": "changed"
     },
     {
       "provider": "baseten",
@@ -389,7 +382,7 @@
       "provider": "baseten",
       "page": "trust",
       "url": "https://trust.baseten.co/",
-      "result": "changed"
+      "result": "already taken today"
     },
     {
       "provider": "baseten",
