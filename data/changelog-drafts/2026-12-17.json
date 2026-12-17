@@ -1,0 +1,148 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-17",
+      "provider": "together",
+      "kind": "policy",
+      "field": null,
+      "page": "data_policy",
+      "before": "Image generation\nVideo generation",
+      "after": "",
+      "source": "https://docs.together.ai/docs/privacy-and-security",
+      "snapshot_before": "data/snapshots/together/data_policy/2026-12-15.txt",
+      "snapshot_after": "data/snapshots/together/data_policy/2026-12-17.txt"
+    },
+    {
+      "date": "2026-12-17",
+      "provider": "fireworks",
+      "kind": "policy",
+      "field": null,
+      "page": "data_policy",
+      "before": "Account admins can additionally turn on the Zero Data Retention policy to reject requests and jobs that would persist or log customer content.",
+      "after": "Account admins can additionally turn on the Data Retention Controls to reject requests and jobs that would persist or log customer content.",
+      "source": "https://docs.fireworks.ai/guides/security_compliance/data_handling",
+      "snapshot_before": "data/snapshots/fireworks/data_policy/2026-12-16.txt",
+      "snapshot_after": "data/snapshots/fireworks/data_policy/2026-12-17.txt"
+    },
+    {
+      "date": "2026-12-17",
+      "provider": "amazon-bedrock",
+      "kind": "policy",
+      "field": null,
+      "page": "terms",
+      "before": "Best of AWS re:Invent\nRegister free for 60+ top sessions and live Q&A on December 15",
+      "after": "Now free on demand\nWatch top curated sessions from anywhere in nine languages",
+      "source": "https://aws.amazon.com/service-terms/",
+      "snapshot_before": "data/snapshots/amazon-bedrock/terms/2026-12-15.txt",
+      "snapshot_after": "data/snapshots/amazon-bedrock/terms/2026-12-17.txt"
+    },
+    {
+      "date": "2026-12-17",
+      "provider": "amazon-bedrock",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "Best of AWS re:Invent\nRegister free for 60+ top sessions and live Q&A on December 15",
+      "after": "Now free on demand\nWatch top curated sessions from anywhere in nine languages",
+      "source": "https://aws.amazon.com/compliance/services-in-scope/",
+      "snapshot_before": "data/snapshots/amazon-bedrock/trust/2026-12-15.txt",
+      "snapshot_after": "data/snapshots/amazon-bedrock/trust/2026-12-17.txt"
+    },
+    {
+      "date": "2026-12-17",
+      "provider": "amazon-bedrock",
+      "kind": "policy",
+      "field": null,
+      "page": "subprocessors",
+      "before": "Best of AWS re:Invent\nRegister free for 60+ top sessions and live Q&A on December 15",
+      "after": "Now free on demand\nWatch top curated sessions from anywhere in nine languages",
+      "source": "https://aws.amazon.com/compliance/sub-processors/",
+      "snapshot_before": "data/snapshots/amazon-bedrock/subprocessors/2026-12-15.txt",
+      "snapshot_after": "data/snapshots/amazon-bedrock/subprocessors/2026-12-17.txt"
+    },
+    {
+      "date": "2026-12-17",
+      "provider": "nebius",
+      "kind": "policy",
+      "field": null,
+      "page": "privacy",
+      "before": "Marketing communications: with your consent where required by law, to send promotional updates, newsletters, information about new features, events, special offers, and other communications we believe may be relevant to you. We may also contact business professionals about Nebius services relevant to their professional role on the basis of our legitimate interest, in compliance with applicable electronic marketing rules (including obtaining prior consent where required). You can object to or opt out of direct marketing at any time, free of charge, by using the unsubscribe link in our communications or by contacting us, and we will then stop processing your personal data for that purpose.",
+      "after": "Marketing communications: with your consent where required by law, to send promotional updates, newsletters, information about new features, events, special offers, and other communications we believe may be relevant to you. Where prior consent is not required, we may send these communications on the basis of our legitimate interest, for example when you provide your details through one of our forms and do not uncheck the marketing box. We may also contact business professionals about Nebius services relevant to their professional role on the basis of our legitimate interest, in compliance with applicable electronic marketing rules (including obtaining prior consent where required). You can object to or opt out of direct marketing at any time, free of charge, by using the unsubscribe link in our communications or by contacting us, and we will then stop processing your personal data for that purpose.",
+      "source": "https://docs.nebius.com/legal/privacy",
+      "snapshot_before": "data/snapshots/nebius/privacy/2026-12-16.txt",
+      "snapshot_after": "data/snapshots/nebius/privacy/2026-12-17.txt"
+    },
+    {
+      "date": "2026-12-17",
+      "provider": "nebius",
+      "kind": "policy",
+      "field": null,
+      "page": "privacy",
+      "before": "Consent\nMonthly newsletter about new Nebius Cloud features, sent only after prior opt‑in",
+      "after": "Consent, or our legitimate interest where the law does not require prior consent\nMonthly newsletter about new Nebius Cloud features, sent after you opt‑in or, where prior consent is not required, unless you uncheck the box on our form or unsubscribe",
+      "source": "https://docs.nebius.com/legal/privacy",
+      "snapshot_before": "data/snapshots/nebius/privacy/2026-12-16.txt",
+      "snapshot_after": "data/snapshots/nebius/privacy/2026-12-17.txt"
+    },
+    {
+      "date": "2026-12-17",
+      "provider": "nebius",
+      "kind": "policy",
+      "field": null,
+      "page": "privacy",
+      "before": "Publication date: December 15, 2026\nEffective date: December 15, 2026",
+      "after": "Publication date: December 17, 2026\nEffective date: December 17, 2026",
+      "source": "https://docs.nebius.com/legal/privacy",
+      "snapshot_before": "data/snapshots/nebius/privacy/2026-12-16.txt",
+      "snapshot_after": "data/snapshots/nebius/privacy/2026-12-17.txt"
+    },
+    {
+      "date": "2026-12-17",
+      "provider": "nebius",
+      "kind": "policy",
+      "field": null,
+      "page": "privacy",
+      "before": "Previous version of the document: https://docs.nebius.com/legal/archive/privacy-20261126Previous version of the document: https://docs.nebius.com/legal/archive/privacy-20261111Previous version of the document: https://docs.nebius.com/legal/archive/privacy-20261109Previous version of the document: https://docs.nebius.com/legal/archive/privacy-20261020Previous version of the document: https://docs.nebius.com/legal/archive/privacy-20260521Previous version of the document: https://docs.nebius.com/legal/archive/privacy-20251105Previous version of the document: https://docs.nebius.com/legal/archive/privacy-20250916Previous version of the document: https://docs.nebius.com/legal/archive/privacy-20250821Previous version of the document: https://docs.nebius.com/legal/archive/privacy-20250401Previous version of the document: https://docs.nebius.com/legal/archive/privacy-20240828",
+      "after": "Previous version of the document: https://docs.nebius.com/legal/archive/privacy-20261215Previous version of the document: https://docs.nebius.com/legal/archive/privacy-20261126Previous version of the document: https://docs.nebius.com/legal/archive/privacy-20261111Previous version of the document: https://docs.nebius.com/legal/archive/privacy-20261109Previous version of the document: https://docs.nebius.com/legal/archive/privacy-20261020Previous version of the document: https://docs.nebius.com/legal/archive/privacy-20260521Previous version of the document: https://docs.nebius.com/legal/archive/privacy-20251105Previous version of the document: https://docs.nebius.com/legal/archive/privacy-20250916Previous version of the document: https://docs.nebius.com/legal/archive/privacy-20250821Previous version of the document: https://docs.nebius.com/legal/archive/privacy-20250401Previous version of the document: https://docs.nebius.com/legal/archive/privacy-20240828",
+      "source": "https://docs.nebius.com/legal/privacy",
+      "snapshot_before": "data/snapshots/nebius/privacy/2026-12-16.txt",
+      "snapshot_after": "data/snapshots/nebius/privacy/2026-12-17.txt"
+    },
+    {
+      "date": "2026-12-17",
+      "provider": "baseten",
+      "kind": "policy",
+      "field": null,
+      "page": "data_policy",
+      "before": "",
+      "after": "Custom roles\nPRIVATE PREVIEW\nPermissions\nPRIVATE PREVIEW",
+      "source": "https://docs.baseten.co/security",
+      "snapshot_before": "data/snapshots/baseten/data_policy/2026-12-16.txt",
+      "snapshot_after": "data/snapshots/baseten/data_policy/2026-12-17.txt"
+    },
+    {
+      "date": "2026-12-17",
+      "provider": "baseten",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "",
+      "after": "COI - Evidence of Insurance - Baseten Labs, Inc (E&O).pdf",
+      "source": "https://trust.baseten.co/",
+      "snapshot_before": "data/snapshots/baseten/trust/2026-12-16.txt",
+      "snapshot_after": "data/snapshots/baseten/trust/2026-12-17.txt"
+    },
+    {
+      "date": "2026-12-17",
+      "provider": "baseten",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "Subscribe to updateshttps://www.fedramp.gov/marketplace/products/FR2632558748/Vanta connects to a company's core systems to continuously monitor these controls.",
+      "after": "Subscribe to updateshttps://www.fedramp.gov/marketplace/products/FR2632558748/Certificate of Insurance - coverage to protect against financial losses resulting from data breaches or other cyber incidents.Vanta connects to a company's core systems to continuously monitor these controls.",
+      "source": "https://trust.baseten.co/",
+      "snapshot_before": "data/snapshots/baseten/trust/2026-12-16.txt",
+      "snapshot_after": "data/snapshots/baseten/trust/2026-12-17.txt"
+    }
+  ]
+}
