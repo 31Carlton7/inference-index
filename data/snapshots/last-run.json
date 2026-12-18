@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "pages": [
     {
       "provider": "together",
@@ -46,7 +46,8 @@
       "provider": "fireworks",
       "page": "data_policy",
       "url": "https://docs.fireworks.ai/guides/security_compliance/data_handling",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-17"
     },
     {
       "provider": "fireworks",
@@ -157,15 +158,13 @@
       "provider": "cerebras",
       "page": "trust",
       "url": "https://trust.cerebras.ai/",
-      "result": "unchanged",
-      "latest": "2026-11-19"
+      "result": "changed"
     },
     {
       "provider": "amazon-bedrock",
       "page": "privacy",
       "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html",
-      "result": "unchanged",
-      "latest": "2026-11-18"
+      "result": "changed"
     },
     {
       "provider": "amazon-bedrock",
@@ -178,26 +177,28 @@
       "provider": "amazon-bedrock",
       "page": "terms",
       "url": "https://aws.amazon.com/service-terms/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-17"
     },
     {
       "provider": "amazon-bedrock",
       "page": "trust",
       "url": "https://aws.amazon.com/compliance/services-in-scope/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-17"
     },
     {
       "provider": "amazon-bedrock",
       "page": "subprocessors",
       "url": "https://aws.amazon.com/compliance/sub-processors/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-17"
     },
     {
       "provider": "google-vertex-ai",
       "page": "privacy",
       "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/zero-data-retention",
-      "result": "unchanged",
-      "latest": "2026-12-15"
+      "result": "changed"
     },
     {
       "provider": "google-vertex-ai",
@@ -301,22 +302,19 @@
       "provider": "sambanova",
       "page": "privacy",
       "url": "https://sambanova.ai/privacy-policy",
-      "result": "unchanged",
-      "latest": "2026-11-18"
+      "result": "changed"
     },
     {
       "provider": "sambanova",
       "page": "data_policy",
       "url": "https://sambanova.ai/data-processing-agreement-sambanova",
-      "result": "unchanged",
-      "latest": "2026-11-18"
+      "result": "changed"
     },
     {
       "provider": "sambanova",
       "page": "terms",
       "url": "https://sambanova.ai/cloud-end-user-license-agreement",
-      "result": "unchanged",
-      "latest": "2026-11-18"
+      "result": "changed"
     },
     {
       "provider": "sambanova",
@@ -390,7 +388,8 @@
       "provider": "baseten",
       "page": "trust",
       "url": "https://trust.baseten.co/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-17"
     },
     {
       "provider": "baseten",
