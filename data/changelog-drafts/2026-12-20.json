@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-20",
+      "provider": "baseten",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "",
+      "after": "Sub-Processor Update\nGeneral\n· Published Sat, Dec 19, 2026\nWe are adding the following entity to our list of subprocessors: SharonAI. SharonAI will be used for cloud compute.\nFor the full list of subprocessors and their locations, refer to the Subprocessor section on the Trust Center. If you have any questions about these changes, please reach out at privacy@baseten.co\nRead moreRead more about Sub-Processor Update",
+      "source": "https://trust.baseten.co/",
+      "snapshot_before": "data/snapshots/baseten/trust/2026-12-17.txt",
+      "snapshot_after": "data/snapshots/baseten/trust/2026-12-20.txt"
+    },
+    {
+      "date": "2026-12-20",
+      "provider": "baseten",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "Subprocessor Update: Baseten Sandboxes\nGeneral\n· Published Wed, Nov 4, 2026\nWe’re updating our subprocessor list to support the launch of Baseten Sandboxes. The additions will take effect on 11/4/2026. Please review the updated Subprocessors page in our Trust Center for details on the new providers, their services, and processing locations. For questions, contact privacy@baseten.co\nRead moreRead more about Subprocessor Update: Baseten Sandboxes",
+      "after": "",
+      "source": "https://trust.baseten.co/",
+      "snapshot_before": "data/snapshots/baseten/trust/2026-12-17.txt",
+      "snapshot_after": "data/snapshots/baseten/trust/2026-12-20.txt"
+    }
+  ]
+}

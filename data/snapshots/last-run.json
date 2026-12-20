@@ -1,11 +1,12 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "pages": [
     {
       "provider": "together",
       "page": "privacy",
       "url": "https://www.together.ai/privacy",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-19"
     },
     {
       "provider": "together",
@@ -18,7 +19,8 @@
       "provider": "together",
       "page": "terms",
       "url": "https://www.together.ai/terms-of-service",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-19"
     },
     {
       "provider": "together",
@@ -45,7 +47,8 @@
       "provider": "fireworks",
       "page": "data_policy",
       "url": "https://docs.fireworks.ai/guides/security_compliance/data_handling",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-19"
     },
     {
       "provider": "fireworks",
@@ -128,27 +131,29 @@
       "provider": "deepinfra",
       "page": "trust",
       "url": "https://trust.deepinfra.com/",
-      "result": "unchanged",
-      "latest": "2026-12-15"
+      "result": "unreadable",
+      "reason": "http 403"
     },
     {
       "provider": "deepinfra",
       "page": "subprocessors",
       "url": "https://trust.deepinfra.com/subprocessors",
-      "result": "unchanged",
-      "latest": "2026-12-10"
+      "result": "unreadable",
+      "reason": "http 403"
     },
     {
       "provider": "cerebras",
       "page": "privacy",
       "url": "https://www.cerebras.ai/privacy-policy",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-19"
     },
     {
       "provider": "cerebras",
       "page": "terms",
       "url": "https://www.cerebras.ai/terms-of-service",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-19"
     },
     {
       "provider": "cerebras",
@@ -168,7 +173,8 @@
       "provider": "amazon-bedrock",
       "page": "data_policy",
       "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-19"
     },
     {
       "provider": "amazon-bedrock",
@@ -391,8 +397,7 @@
       "provider": "baseten",
       "page": "trust",
       "url": "https://trust.baseten.co/",
-      "result": "unchanged",
-      "latest": "2026-12-17"
+      "result": "changed"
     },
     {
       "provider": "baseten",
