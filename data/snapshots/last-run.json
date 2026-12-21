@@ -1,12 +1,11 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "pages": [
     {
       "provider": "together",
       "page": "privacy",
       "url": "https://www.together.ai/privacy",
-      "result": "unchanged",
-      "latest": "2026-12-19"
+      "result": "changed"
     },
     {
       "provider": "together",
@@ -19,8 +18,7 @@
       "provider": "together",
       "page": "terms",
       "url": "https://www.together.ai/terms-of-service",
-      "result": "unchanged",
-      "latest": "2026-12-19"
+      "result": "changed"
     },
     {
       "provider": "together",
@@ -131,15 +129,14 @@
       "provider": "deepinfra",
       "page": "trust",
       "url": "https://trust.deepinfra.com/",
-      "result": "unreadable",
-      "reason": "http 403"
+      "result": "changed"
     },
     {
       "provider": "deepinfra",
       "page": "subprocessors",
       "url": "https://trust.deepinfra.com/subprocessors",
-      "result": "unreadable",
-      "reason": "http 403"
+      "result": "unchanged",
+      "latest": "2026-12-10"
     },
     {
       "provider": "cerebras",
@@ -173,8 +170,7 @@
       "provider": "amazon-bedrock",
       "page": "data_policy",
       "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html",
-      "result": "unchanged",
-      "latest": "2026-12-19"
+      "result": "changed"
     },
     {
       "provider": "amazon-bedrock",
@@ -194,22 +190,19 @@
       "provider": "amazon-bedrock",
       "page": "subprocessors",
       "url": "https://aws.amazon.com/compliance/sub-processors/",
-      "result": "unchanged",
-      "latest": "2026-12-17"
+      "result": "changed"
     },
     {
       "provider": "google-vertex-ai",
       "page": "privacy",
       "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/zero-data-retention",
-      "result": "unchanged",
-      "latest": "2026-12-18"
+      "result": "changed"
     },
     {
       "provider": "google-vertex-ai",
       "page": "terms",
       "url": "https://cloud.google.com/terms/service-terms",
-      "result": "unchanged",
-      "latest": "2026-12-16"
+      "result": "changed"
     },
     {
       "provider": "google-vertex-ai",
@@ -376,28 +369,26 @@
       "provider": "baseten",
       "page": "privacy",
       "url": "https://www.baseten.co/privacy-policy/",
-      "result": "unchanged",
-      "latest": "2026-12-11"
+      "result": "changed"
     },
     {
       "provider": "baseten",
       "page": "data_policy",
       "url": "https://docs.baseten.co/security",
-      "result": "unchanged",
-      "latest": "2026-12-18"
+      "result": "changed"
     },
     {
       "provider": "baseten",
       "page": "terms",
       "url": "https://www.baseten.co/terms-and-conditions/",
-      "result": "unchanged",
-      "latest": "2026-12-11"
+      "result": "changed"
     },
     {
       "provider": "baseten",
       "page": "trust",
       "url": "https://trust.baseten.co/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-20"
     },
     {
       "provider": "baseten",
