@@ -1,11 +1,12 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "pages": [
     {
       "provider": "together",
       "page": "privacy",
       "url": "https://www.together.ai/privacy",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-21"
     },
     {
       "provider": "together",
@@ -18,7 +19,8 @@
       "provider": "together",
       "page": "terms",
       "url": "https://www.together.ai/terms-of-service",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-21"
     },
     {
       "provider": "together",
@@ -59,8 +61,7 @@
       "provider": "fireworks",
       "page": "trust",
       "url": "https://trust.fireworks.ai/",
-      "result": "unchanged",
-      "latest": "2026-12-11"
+      "result": "changed"
     },
     {
       "provider": "fireworks",
@@ -129,7 +130,8 @@
       "provider": "deepinfra",
       "page": "trust",
       "url": "https://trust.deepinfra.com/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-21"
     },
     {
       "provider": "deepinfra",
@@ -190,19 +192,22 @@
       "provider": "amazon-bedrock",
       "page": "subprocessors",
       "url": "https://aws.amazon.com/compliance/sub-processors/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-21"
     },
     {
       "provider": "google-vertex-ai",
       "page": "privacy",
       "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/zero-data-retention",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-21"
     },
     {
       "provider": "google-vertex-ai",
       "page": "terms",
       "url": "https://cloud.google.com/terms/service-terms",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-21"
     },
     {
       "provider": "google-vertex-ai",
@@ -264,8 +269,7 @@
       "provider": "novita",
       "page": "privacy",
       "url": "https://novita.ai/legal/privacy-policy",
-      "result": "unchanged",
-      "latest": "2026-12-16"
+      "result": "changed"
     },
     {
       "provider": "novita",
@@ -278,8 +282,7 @@
       "provider": "novita",
       "page": "terms",
       "url": "https://novita.ai/legal/terms-of-service",
-      "result": "unchanged",
-      "latest": "2026-12-16"
+      "result": "changed"
     },
     {
       "provider": "novita",
@@ -375,7 +378,8 @@
       "provider": "baseten",
       "page": "data_policy",
       "url": "https://docs.baseten.co/security",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-21"
     },
     {
       "provider": "baseten",

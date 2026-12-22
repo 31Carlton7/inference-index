@@ -1,0 +1,136 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-22",
+      "provider": "fireworks",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "",
+      "after": "View 1 more",
+      "source": "https://trust.fireworks.ai/",
+      "snapshot_before": "data/snapshots/fireworks/trust/2026-12-11.txt",
+      "snapshot_after": "data/snapshots/fireworks/trust/2026-12-22.txt"
+    },
+    {
+      "date": "2026-12-22",
+      "provider": "amazon-bedrock",
+      "kind": "policy",
+      "field": null,
+      "page": "data_policy",
+      "before": "Claude models released before Claude Fable 5 don't require data retention. For a list of the models that require data retention, see Amazon Bedrock abuse detection.",
+      "after": "For more information about the models that require data retention, see Amazon Bedrock abuse detection.",
+      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html",
+      "snapshot_before": "data/snapshots/amazon-bedrock/data_policy/2026-12-21.txt",
+      "snapshot_after": "data/snapshots/amazon-bedrock/data_policy/2026-12-22.txt"
+    },
+    {
+      "date": "2026-12-22",
+      "provider": "amazon-bedrock",
+      "kind": "policy",
+      "field": null,
+      "page": "data_policy",
+      "before": "Example 2: GPT-6 Cyber requires data retention (allowed_modes: [\"default\", \"aws_review\", \"provider_data_share\"]). ZDR isn't available for GPT-6 Cyber. If your effective mode is none, the model is unavailable, even if your account is enrolled in OpenAI ZDR for other OpenAI models. If your account is enrolled in OpenAI Private Safety Processing (PSP), set default for the projects or accounts that call the OpenAI models that PSP supports. If you already use aws_review, you can keep it. For more information, see PSP for OpenAI models.",
+      "after": "Example 2: GPT-6 Cyber and GPT-6.2 Cyber require data retention (allowed_modes: [\"default\", \"aws_review\", \"provider_data_share\"]). ZDR isn't available for GPT-6 Cyber or GPT-6.2 Cyber. If your effective mode is none, the models are unavailable, even if your account is enrolled in OpenAI ZDR for other OpenAI models. If your account is enrolled in OpenAI Private Safety Processing (PSP), set default for the projects or accounts that call the OpenAI models that PSP supports. If you already use aws_review, you can keep it. For more information, see PSP for OpenAI models.",
+      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html",
+      "snapshot_before": "data/snapshots/amazon-bedrock/data_policy/2026-12-21.txt",
+      "snapshot_after": "data/snapshots/amazon-bedrock/data_policy/2026-12-22.txt"
+    },
+    {
+      "date": "2026-12-22",
+      "provider": "amazon-bedrock",
+      "kind": "policy",
+      "field": null,
+      "page": "data_policy",
+      "before": "If your account is enrolled in ZDR, the supported models keep ZDR when you enroll in OpenAI Private Safety Processing (PSP). Some OpenAI models, such as GPT-6 Cyber, require data retention, and ZDR isn't available for them. PSP lets you store their retained inputs and outputs in your own Amazon S3 bucket. If you enroll in PSP without enrolling in ZDR, PSP applies to all of your OpenAI models in the enrolled scope, and Amazon Bedrock stores the inputs and outputs that it retains from those models under your PSP storage configuration. In the preview, PSP applies only to requests on the bedrock-runtime endpoint. The program's page describes where Amazon Bedrock stores them, for how long, and who reviews them. For more information, see PSP for OpenAI models.",
+      "after": "If your account is enrolled in ZDR, the supported models keep ZDR when you enroll in OpenAI Private Safety Processing (PSP). Some OpenAI models, such as GPT-6 Cyber and GPT-6.2 Cyber, require data retention, and ZDR isn't available for them. PSP lets you store their retained inputs and outputs in your own Amazon S3 bucket. If you enroll in PSP without enrolling in ZDR, PSP applies to all of your OpenAI models in the enrolled scope, and Amazon Bedrock stores the inputs and outputs that it retains from those models under your PSP storage configuration. In the preview, PSP applies only to requests on the bedrock-runtime endpoint. The program's page describes where Amazon Bedrock stores them, for how long, and who reviews them. For more information, see PSP for OpenAI models.",
+      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html",
+      "snapshot_before": "data/snapshots/amazon-bedrock/data_policy/2026-12-21.txt",
+      "snapshot_after": "data/snapshots/amazon-bedrock/data_policy/2026-12-22.txt"
+    },
+    {
+      "date": "2026-12-22",
+      "provider": "amazon-bedrock",
+      "kind": "policy",
+      "field": null,
+      "page": "data_policy",
+      "before": "This prevents anyone in the organization from setting data retention to anything other than none, so Amazon Bedrock doesn't retain your inputs and outputs, except as the AWS Service Terms describe for content that automated systems flag as potential CSAM. The Null condition limits the policy to calls that set a mode, so project renames still work. A request to create a project always sets a mode, and uses inherit when you don't specify one, so when you create a project, set its mode to none, or the policy denies the request. This policy also blocks models that require data retention, such as GPT-6 Cyber. To use them through a trusted access program such as OpenAI Private Safety Processing (PSP), add an exception for the accounts that you enroll. For an example, see PSP for OpenAI models. The OpenAI models that OpenAI ZDR supports work under this policy after you opt in to ZDR, because ZDR makes none available for them. For a policy that requires ZDR across your organization on both endpoints, see Control access to ZDR.",
+      "after": "This prevents anyone in the organization from setting data retention to anything other than none, so Amazon Bedrock doesn't retain your inputs and outputs, except as the AWS Service Terms describe for content that automated systems flag as potential CSAM. The Null condition limits the policy to calls that set a mode, so project renames still work. A request to create a project always sets a mode, and uses inherit when you don't specify one, so when you create a project, set its mode to none, or the policy denies the request. This policy also blocks models that require data retention, such as GPT-6 Cyber and GPT-6.2 Cyber. To use them through a trusted access program such as OpenAI Private Safety Processing (PSP), add an exception for the accounts that you enroll. For an example, see PSP for OpenAI models. The OpenAI models that OpenAI ZDR supports work under this policy after you opt in to ZDR, because ZDR makes none available for them. For a policy that requires ZDR across your organization on both endpoints, see Control access to ZDR.",
+      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html",
+      "snapshot_before": "data/snapshots/amazon-bedrock/data_policy/2026-12-21.txt",
+      "snapshot_after": "data/snapshots/amazon-bedrock/data_policy/2026-12-22.txt"
+    },
+    {
+      "date": "2026-12-22",
+      "provider": "novita",
+      "kind": "policy",
+      "field": null,
+      "page": "privacy",
+      "before": "200+ models and secure agent runtimes — unified under one API. Free to start, scales as you grow.",
+      "after": "Build your agent with Novita Model APIs and Agent Sandbox.",
+      "source": "https://novita.ai/legal/privacy-policy",
+      "snapshot_before": "data/snapshots/novita/privacy/2026-12-16.txt",
+      "snapshot_after": "data/snapshots/novita/privacy/2026-12-22.txt"
+    },
+    {
+      "date": "2026-12-22",
+      "provider": "novita",
+      "kind": "policy",
+      "field": null,
+      "page": "privacy",
+      "before": "",
+      "after": "Models\nSee all LLMs\nQwen\nDeepSeek\nKimi\nGLM\nLing\nTencent HY",
+      "source": "https://novita.ai/legal/privacy-policy",
+      "snapshot_before": "data/snapshots/novita/privacy/2026-12-16.txt",
+      "snapshot_after": "data/snapshots/novita/privacy/2026-12-22.txt"
+    },
+    {
+      "date": "2026-12-22",
+      "provider": "novita",
+      "kind": "policy",
+      "field": null,
+      "page": "terms",
+      "before": "200+ models and secure agent runtimes — unified under one API. Free to start, scales as you grow.",
+      "after": "Build your agent with Novita Model APIs and Agent Sandbox.",
+      "source": "https://novita.ai/legal/terms-of-service",
+      "snapshot_before": "data/snapshots/novita/terms/2026-12-16.txt",
+      "snapshot_after": "data/snapshots/novita/terms/2026-12-22.txt"
+    },
+    {
+      "date": "2026-12-22",
+      "provider": "novita",
+      "kind": "policy",
+      "field": null,
+      "page": "terms",
+      "before": "",
+      "after": "Models\nSee all LLMs\nQwen\nDeepSeek\nKimi\nGLM\nLing\nTencent HY",
+      "source": "https://novita.ai/legal/terms-of-service",
+      "snapshot_before": "data/snapshots/novita/terms/2026-12-16.txt",
+      "snapshot_after": "data/snapshots/novita/terms/2026-12-22.txt"
+    },
+    {
+      "date": "2026-12-22",
+      "provider": "baseten",
+      "kind": "policy",
+      "field": null,
+      "page": "privacy",
+      "before": "",
+      "after": "Cookie Preferences",
+      "source": "https://www.baseten.co/privacy-policy/",
+      "snapshot_before": "data/snapshots/baseten/privacy/2026-12-21.txt",
+      "snapshot_after": "data/snapshots/baseten/privacy/2026-12-22.txt"
+    },
+    {
+      "date": "2026-12-22",
+      "provider": "baseten",
+      "kind": "policy",
+      "field": null,
+      "page": "terms",
+      "before": "",
+      "after": "Cookie Preferences",
+      "source": "https://www.baseten.co/terms-and-conditions/",
+      "snapshot_before": "data/snapshots/baseten/terms/2026-12-21.txt",
+      "snapshot_after": "data/snapshots/baseten/terms/2026-12-22.txt"
+    }
+  ]
+}
