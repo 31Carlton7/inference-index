@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "pages": [
     {
       "provider": "together",
@@ -40,8 +40,7 @@
       "provider": "fireworks",
       "page": "privacy",
       "url": "https://fireworks.ai/privacy-policy",
-      "result": "unchanged",
-      "latest": "2026-12-16"
+      "result": "changed"
     },
     {
       "provider": "fireworks",
@@ -95,8 +94,7 @@
       "provider": "groq",
       "page": "trust",
       "url": "https://trust.groq.com/",
-      "result": "unchanged",
-      "latest": "2026-11-20"
+      "result": "changed"
     },
     {
       "provider": "groq",
@@ -172,7 +170,8 @@
       "provider": "amazon-bedrock",
       "page": "data_policy",
       "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-22"
     },
     {
       "provider": "amazon-bedrock",
@@ -255,8 +254,7 @@
       "provider": "azure-ai-foundry",
       "page": "subprocessors",
       "url": "https://www.microsoft.com/en-us/trust-center/privacy/data-access",
-      "result": "unchanged",
-      "latest": "2026-11-18"
+      "result": "changed"
     },
     {
       "provider": "azure-ai-foundry",
@@ -269,7 +267,8 @@
       "provider": "novita",
       "page": "privacy",
       "url": "https://novita.ai/legal/privacy-policy",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-22"
     },
     {
       "provider": "novita",
@@ -282,7 +281,8 @@
       "provider": "novita",
       "page": "terms",
       "url": "https://novita.ai/legal/terms-of-service",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-22"
     },
     {
       "provider": "novita",
@@ -372,20 +372,21 @@
       "provider": "baseten",
       "page": "privacy",
       "url": "https://www.baseten.co/privacy-policy/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-22"
     },
     {
       "provider": "baseten",
       "page": "data_policy",
       "url": "https://docs.baseten.co/security",
-      "result": "unchanged",
-      "latest": "2026-12-21"
+      "result": "changed"
     },
     {
       "provider": "baseten",
       "page": "terms",
       "url": "https://www.baseten.co/terms-and-conditions/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-22"
     },
     {
       "provider": "baseten",

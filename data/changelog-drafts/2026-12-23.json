@@ -1,0 +1,172 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-23",
+      "provider": "fireworks",
+      "kind": "policy",
+      "field": null,
+      "page": "privacy",
+      "before": "",
+      "after": "Cyber defense\nPersonal agents",
+      "source": "https://fireworks.ai/privacy-policy",
+      "snapshot_before": "data/snapshots/fireworks/privacy/2026-12-16.txt",
+      "snapshot_after": "data/snapshots/fireworks/privacy/2026-12-23.txt"
+    },
+    {
+      "date": "2026-12-23",
+      "provider": "fireworks",
+      "kind": "policy",
+      "field": null,
+      "page": "privacy",
+      "before": "Agentic systems",
+      "after": "",
+      "source": "https://fireworks.ai/privacy-policy",
+      "snapshot_before": "data/snapshots/fireworks/privacy/2026-12-16.txt",
+      "snapshot_after": "data/snapshots/fireworks/privacy/2026-12-23.txt"
+    },
+    {
+      "date": "2026-12-23",
+      "provider": "fireworks",
+      "kind": "policy",
+      "field": null,
+      "page": "privacy",
+      "before": "Multimodal",
+      "after": "",
+      "source": "https://fireworks.ai/privacy-policy",
+      "snapshot_before": "data/snapshots/fireworks/privacy/2026-12-16.txt",
+      "snapshot_after": "data/snapshots/fireworks/privacy/2026-12-23.txt"
+    },
+    {
+      "date": "2026-12-23",
+      "provider": "fireworks",
+      "kind": "policy",
+      "field": null,
+      "page": "privacy",
+      "before": "",
+      "after": "Forum",
+      "source": "https://fireworks.ai/privacy-policy",
+      "snapshot_before": "data/snapshots/fireworks/privacy/2026-12-16.txt",
+      "snapshot_after": "data/snapshots/fireworks/privacy/2026-12-23.txt"
+    },
+    {
+      "date": "2026-12-23",
+      "provider": "fireworks",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "",
+      "after": "Fireworks Serverless Inference - ZDR Letter or Attestation by Trail of Bits",
+      "source": "https://trust.fireworks.ai/",
+      "snapshot_before": "data/snapshots/fireworks/trust/2026-12-22.txt",
+      "snapshot_after": "data/snapshots/fireworks/trust/2026-12-23.txt"
+    },
+    {
+      "date": "2026-12-23",
+      "provider": "fireworks",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "ISO 27001 Certificate\nView 4 more",
+      "after": "View 5 more",
+      "source": "https://trust.fireworks.ai/",
+      "snapshot_before": "data/snapshots/fireworks/trust/2026-12-22.txt",
+      "snapshot_after": "data/snapshots/fireworks/trust/2026-12-23.txt"
+    },
+    {
+      "date": "2026-12-23",
+      "provider": "fireworks",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "View 1 more",
+      "after": "",
+      "source": "https://trust.fireworks.ai/",
+      "snapshot_before": "data/snapshots/fireworks/trust/2026-12-22.txt",
+      "snapshot_after": "data/snapshots/fireworks/trust/2026-12-23.txt"
+    },
+    {
+      "date": "2026-12-23",
+      "provider": "fireworks",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "",
+      "after": "Independent Zero Data Retention attestation from Trail of Bits\nGeneral\n· Published Wed, Dec 23, 2026\nWe've published a letter of attestation from Trail of Bits. It covers Zero Data Retention (ZDR) for Fireworks Serverless Inference requests routed through the Vercel AI Gateway.\nFrom December 14 to 18, 2026, Trail of Bits reviewed our source code and production infrastructure configuration. They also ran live tests in production: they sent requests marked with tracer strings to each in-scope model, then searched our production logs and systems for any trace of them.\nThey tested seven ZDR claims, including:\nCustomer data is never written to durable storage.\nCustomer data never appears in logs, traces, metrics, crash dumps or debugging tools.\nCustomer data is never used for training or model improvement.\nTrail of Bits found that, as of December 18, 2026, Serverless Inference met all seven claims. Across all 19 models in scope, they found no evidence that prompts or outputs were retained. The letter's appendix lists those 19 models. You can download the full letter here at our Trust Center!\nRead moreRead more about Independent Zero Data Retention attestation from Trail of Bits\nNew whitepaper: Security, Privacy and Compliance at Fireworks\nGeneral\n· Published Wed, Dec 23, 2026\nVersion 2.0.0 of our Security, Privacy and Compliance whitepaper is now available. It explains how we secure the platform, run our cybersecurity program and protect customer data. Each control is mapped to the frameworks your reviewers use, including NIST CSF 2.0, NIST AI RMF and Google SAIF.\nThe whitepaper has four parts:\nProduct and platform security: architecture, defense in depth, encryption (including post-quantum key exchange), enterprise features, Zero Data Retention and AI security.\nCybersecurity program: governance, secure development, offensive testing, 24/7 detection and response, and production access.\nData privacy: data classification, retention, deletion, privacy operations and international transfers.\nCompliance: certifications and audits, regulatory alignment, shared responsibility and scope limits.\nEvery control is labeled with how it is assured: independently attested, enforced in platform, operational practice, or customer-configured. Risk teams can then weigh each claim on its own evidence. You can view the whitepaper here on our Trust Center!\nRead moreRead more about New whitepaper: Security, Privacy and Compliance at Fireworks",
+      "source": "https://trust.fireworks.ai/",
+      "snapshot_before": "data/snapshots/fireworks/trust/2026-12-22.txt",
+      "snapshot_after": "data/snapshots/fireworks/trust/2026-12-23.txt"
+    },
+    {
+      "date": "2026-12-23",
+      "provider": "fireworks",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "HIPAA Report of Compliance\nCompliance\n· Published Thu, Jan 29, 2026\nAdded most recent HIPAA Report of Compliance.\nSubprocessor clarifications\nGeneral\n· Published Tue, Nov 18, 2025\nAdded clarifying information regarding our Subprocessor use and locations.",
+      "after": "",
+      "source": "https://trust.fireworks.ai/",
+      "snapshot_before": "data/snapshots/fireworks/trust/2026-12-22.txt",
+      "snapshot_after": "data/snapshots/fireworks/trust/2026-12-23.txt"
+    },
+    {
+      "date": "2026-12-23",
+      "provider": "groq",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "",
+      "after": "SOC 2 Type II - 2026",
+      "source": "https://trust.groq.com/",
+      "snapshot_before": "data/snapshots/groq/trust/2026-11-20.txt",
+      "snapshot_after": "data/snapshots/groq/trust/2026-12-23.txt"
+    },
+    {
+      "date": "2026-12-23",
+      "provider": "groq",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "",
+      "after": "Groq - 2026 SOC 2 Bridge Letter",
+      "source": "https://trust.groq.com/",
+      "snapshot_before": "data/snapshots/groq/trust/2026-11-20.txt",
+      "snapshot_after": "data/snapshots/groq/trust/2026-12-23.txt"
+    },
+    {
+      "date": "2026-12-23",
+      "provider": "groq",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "Groq - 2026 SOC 2 Bridge Letter",
+      "after": "",
+      "source": "https://trust.groq.com/",
+      "snapshot_before": "data/snapshots/groq/trust/2026-11-20.txt",
+      "snapshot_after": "data/snapshots/groq/trust/2026-12-23.txt"
+    },
+    {
+      "date": "2026-12-23",
+      "provider": "azure-ai-foundry",
+      "kind": "policy",
+      "field": null,
+      "page": "subprocessors",
+      "before": "",
+      "after": "AI-Accelerated Cryptographic Risk",
+      "source": "https://www.microsoft.com/en-us/trust-center/privacy/data-access",
+      "snapshot_before": "data/snapshots/azure-ai-foundry/subprocessors/2026-11-18.txt",
+      "snapshot_after": "data/snapshots/azure-ai-foundry/subprocessors/2026-12-23.txt"
+    },
+    {
+      "date": "2026-12-23",
+      "provider": "baseten",
+      "kind": "policy",
+      "field": null,
+      "page": "data_policy",
+      "before": "To keep weights and request payloads encrypted with keys you own, your model can exchange a runtime OIDC token for credentials to a key management service (KMS) you run. It then asks that KMS to unwrap the data key and uses the key to decrypt and encrypt the data. See bring your own key (BYOK) encryption for recipes with model code.",
+      "after": "To keep weights, request payloads, or training data encrypted with keys you own, your model or training job can exchange a runtime OIDC token for credentials to a key management service (KMS) you run. It then asks that KMS to unwrap the data key and uses the key to decrypt and encrypt the data. See bring your own key (BYOK) encryption for recipes with model and training code.",
+      "source": "https://docs.baseten.co/security",
+      "snapshot_before": "data/snapshots/baseten/data_policy/2026-12-21.txt",
+      "snapshot_after": "data/snapshots/baseten/data_policy/2026-12-23.txt"
+    }
+  ]
+}
