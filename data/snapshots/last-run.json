@@ -1,12 +1,11 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "pages": [
     {
       "provider": "together",
       "page": "privacy",
       "url": "https://www.together.ai/privacy",
-      "result": "unchanged",
-      "latest": "2026-12-21"
+      "result": "changed"
     },
     {
       "provider": "together",
@@ -19,8 +18,7 @@
       "provider": "together",
       "page": "terms",
       "url": "https://www.together.ai/terms-of-service",
-      "result": "unchanged",
-      "latest": "2026-12-21"
+      "result": "changed"
     },
     {
       "provider": "together",
@@ -40,7 +38,8 @@
       "provider": "fireworks",
       "page": "privacy",
       "url": "https://fireworks.ai/privacy-policy",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-23"
     },
     {
       "provider": "fireworks",
@@ -66,8 +65,7 @@
       "provider": "fireworks",
       "page": "subprocessors",
       "url": "https://trust.fireworks.ai/subprocessors",
-      "result": "unchanged",
-      "latest": "2026-11-19"
+      "result": "changed"
     },
     {
       "provider": "groq",
@@ -94,7 +92,8 @@
       "provider": "groq",
       "page": "trust",
       "url": "https://trust.groq.com/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-23"
     },
     {
       "provider": "groq",
@@ -254,7 +253,8 @@
       "provider": "azure-ai-foundry",
       "page": "subprocessors",
       "url": "https://www.microsoft.com/en-us/trust-center/privacy/data-access",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-23"
     },
     {
       "provider": "azure-ai-foundry",
@@ -358,8 +358,7 @@
       "provider": "nebius",
       "page": "trust",
       "url": "https://nebius.com/trust-center",
-      "result": "unchanged",
-      "latest": "2026-11-18"
+      "result": "changed"
     },
     {
       "provider": "nebius",
@@ -372,8 +371,7 @@
       "provider": "baseten",
       "page": "privacy",
       "url": "https://www.baseten.co/privacy-policy/",
-      "result": "unchanged",
-      "latest": "2026-12-22"
+      "result": "changed"
     },
     {
       "provider": "baseten",
@@ -385,8 +383,7 @@
       "provider": "baseten",
       "page": "terms",
       "url": "https://www.baseten.co/terms-and-conditions/",
-      "result": "unchanged",
-      "latest": "2026-12-22"
+      "result": "changed"
     },
     {
       "provider": "baseten",
@@ -406,22 +403,19 @@
       "provider": "hyperbolic",
       "page": "privacy",
       "url": "https://www.hyperbolic.ai/privacy",
-      "result": "unchanged",
-      "latest": "2026-11-18"
+      "result": "changed"
     },
     {
       "provider": "hyperbolic",
       "page": "data_policy",
       "url": "https://www.hyperbolic.ai/privacy/faq",
-      "result": "unchanged",
-      "latest": "2026-11-18"
+      "result": "changed"
     },
     {
       "provider": "hyperbolic",
       "page": "terms",
       "url": "https://www.hyperbolic.ai/terms",
-      "result": "unchanged",
-      "latest": "2026-11-18"
+      "result": "changed"
     },
     {
       "provider": "hyperbolic",
