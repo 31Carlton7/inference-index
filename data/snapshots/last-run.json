@@ -1,11 +1,12 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "pages": [
     {
       "provider": "together",
       "page": "privacy",
       "url": "https://www.together.ai/privacy",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-24"
     },
     {
       "provider": "together",
@@ -18,7 +19,8 @@
       "provider": "together",
       "page": "terms",
       "url": "https://www.together.ai/terms-of-service",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-24"
     },
     {
       "provider": "together",
@@ -59,13 +61,15 @@
       "provider": "fireworks",
       "page": "trust",
       "url": "https://trust.fireworks.ai/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-24"
     },
     {
       "provider": "fireworks",
       "page": "subprocessors",
       "url": "https://trust.fireworks.ai/subprocessors",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-24"
     },
     {
       "provider": "groq",
@@ -358,7 +362,8 @@
       "provider": "nebius",
       "page": "trust",
       "url": "https://nebius.com/trust-center",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-24"
     },
     {
       "provider": "nebius",
@@ -371,19 +376,22 @@
       "provider": "baseten",
       "page": "privacy",
       "url": "https://www.baseten.co/privacy-policy/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-24"
     },
     {
       "provider": "baseten",
       "page": "data_policy",
       "url": "https://docs.baseten.co/security",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-24"
     },
     {
       "provider": "baseten",
       "page": "terms",
       "url": "https://www.baseten.co/terms-and-conditions/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-24"
     },
     {
       "provider": "baseten",
@@ -403,19 +411,22 @@
       "provider": "hyperbolic",
       "page": "privacy",
       "url": "https://www.hyperbolic.ai/privacy",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-24"
     },
     {
       "provider": "hyperbolic",
       "page": "data_policy",
       "url": "https://www.hyperbolic.ai/privacy/faq",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-24"
     },
     {
       "provider": "hyperbolic",
       "page": "terms",
       "url": "https://www.hyperbolic.ai/terms",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-24"
     },
     {
       "provider": "hyperbolic",
