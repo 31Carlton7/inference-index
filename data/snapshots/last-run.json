@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "pages": [
     {
       "provider": "together",
@@ -159,8 +159,8 @@
       "provider": "cerebras",
       "page": "trust",
       "url": "https://trust.cerebras.ai/",
-      "result": "unchanged",
-      "latest": "2026-12-18"
+      "result": "unreadable",
+      "reason": "only 1 characters of text"
     },
     {
       "provider": "amazon-bedrock",
