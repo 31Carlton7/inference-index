@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "pages": [
     {
       "provider": "together",
@@ -96,8 +96,7 @@
       "provider": "groq",
       "page": "trust",
       "url": "https://trust.groq.com/",
-      "result": "unchanged",
-      "latest": "2026-12-23"
+      "result": "changed"
     },
     {
       "provider": "groq",
@@ -159,8 +158,8 @@
       "provider": "cerebras",
       "page": "trust",
       "url": "https://trust.cerebras.ai/",
-      "result": "unreadable",
-      "reason": "only 1 characters of text"
+      "result": "unchanged",
+      "latest": "2026-12-18"
     },
     {
       "provider": "amazon-bedrock",
@@ -390,8 +389,7 @@
       "provider": "baseten",
       "page": "terms",
       "url": "https://www.baseten.co/terms-and-conditions/",
-      "result": "unchanged",
-      "latest": "2026-12-24"
+      "result": "changed"
     },
     {
       "provider": "baseten",

@@ -1,0 +1,40 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-28",
+      "provider": "groq",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "SOC 2 Type II - 2024\nGroq - 2026 SOC 2 Bridge Letter",
+      "after": "",
+      "source": "https://trust.groq.com/",
+      "snapshot_before": "data/snapshots/groq/trust/2026-12-23.txt",
+      "snapshot_after": "data/snapshots/groq/trust/2026-12-28.txt"
+    },
+    {
+      "date": "2026-12-28",
+      "provider": "groq",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "Subscribe to updatesGroq, Inc. SOC2 Type II Report For the Period March 18, 2025 to June 18, 2025Groq, Inc. SOC2 Type II Report For the Period March 18, 2024 to June 18, 2024",
+      "after": "Subscribe to updatesGroq, Inc. SOC2 Type II Report For the Period March 18, 2025 to June 18, 2025",
+      "source": "https://trust.groq.com/",
+      "snapshot_before": "data/snapshots/groq/trust/2026-12-23.txt",
+      "snapshot_after": "data/snapshots/groq/trust/2026-12-28.txt"
+    },
+    {
+      "date": "2026-12-28",
+      "provider": "baseten",
+      "kind": "policy",
+      "field": null,
+      "page": "terms",
+      "before": "12.7. Export; International Trade Laws. Customer agrees not to export, reexport, or transfer any U.S. technical data (as defined in the U.S. Export Administration Regulations (\"EAR\")), software, or technology acquired from Baseten in violation of International Trade Laws. \"International Trade Laws\" means all applicable sanctions, export, import, customs, trade, and anti-boycott laws and regulations administered, enacted, or enforced by the United States or any other relevant jurisdiction, including those administered by the U.S. Department of the Treasury's Office of Foreign Assets Control (\"OFAC\") or the U.S. Department of State, the EAR, the U.S. International Traffic in Arms Regulations, the import rules administered by U.S. Customs and Border Protection or the U.S. Department of Commerce, and the anti-boycott laws administered by the U.S. Departments of Commerce or Treasury. References in this Agreement to \"applicable law\" or \"applicable laws\" include International Trade Laws, in each case as applicable to the relevant party and its activities under this Agreement. Customer represents and warrants, on a continuing basis, that neither Customer nor any of its subsidiaries: (a) is identified on, or owned fifty percent (50%) or more or (where relevant under International Trade Laws) controlled by any party identified on, any sanctions-related list of restricted parties maintained by the United States or any other relevant jurisdiction, including the List of Specially Designated Nationals and Blocked Persons maintained by OFAC and the Denied Persons List, Entity List, Military End User List, and Unverified List maintained by the Bureau of Industry and Security of the U.S. Department of Commerce (any such party, a \"Restricted Party\"); or (b) is located in, ordinarily resident in, or organized under the laws of any country or territory subject to comprehensive territory-wide sanctions (as of the Effective Date, Cuba, Iran, North Korea, the Crimea region of Ukraine, and the so-called Donetsk People's Republic and Luhansk People's Republic) (each, a \"Sanctioned Jurisdiction\"). Customer will not use the Services in transactions involving, or for the benefit of, any Restricted Party or any party located in, ordinarily resident in, or organized under the laws of a Sanctioned Jurisdiction, and Customer maintains written policies, procedures, and controls reasonably designed to ensure compliance with International Trade Laws. Notwithstanding anything contained in this Agreement to the contrary, Baseten reserves the right to immediately suspend or terminate a Customer or this Agreement if Customer uses the Services in connection with a Restricted Party or Sanctioned Jurisdiction. If Baseten identifies red flags indicating potential noncompliance with International Trade Laws (including End User traffic originating from a Sanctioned Jurisdiction), Customer will, upon Baseten's reasonable request, provide information reasonably sufficient to demonstrate compliance, and Baseten may exercise its rights under Section 4.5 (Removal Requests) with respect to any violation.",
+      "after": "12.7. Export; International Trade Laws. Customer agrees not to export, reexport, or transfer any U.S. technical data (as defined in the U.S. Export Administration Regulations (\"EAR\")), software, or technology acquired from Baseten in violation of International Trade Laws. \"International Trade Laws\" means all applicable sanctions, export, import, customs, trade, and anti-boycott laws and regulations administered, enacted, or enforced by the United States or any other relevant jurisdiction, including those administered by the U.S. Department of the Treasury's Office of Foreign Assets Control (\"OFAC\") or the U.S. Department of State, the EAR, the U.S. International Traffic in Arms Regulations, the import rules administered by U.S. Customs and Border Protection or the U.S. Department of Commerce, and the anti-boycott laws administered by the U.S. Departments of Commerce or Treasury. References in this Agreement to \"applicable law\" or \"applicable laws\" include International Trade Laws, in each case as applicable to the relevant party and its activities under this Agreement. Customer represents and warrants, on a continuing basis, that neither Customer nor any of its subsidiaries: (a) is identified on, or owned fifty percent (50%) or more or (where relevant under International Trade Laws) controlled by any party identified on, any sanctions-related list of restricted parties maintained by the United States or any other relevant jurisdiction, including the List of Specially Designated Nationals and Blocked Persons maintained by OFAC and the Denied Persons List, Entity List, Military End User List, and Unverified List maintained by the Bureau of Industry and Security of the U.S. Department of Commerce (any such party, a \"Restricted Party\"); (b) is located in, ordinarily resident in, or organized under the laws of any country or territory subject to comprehensive territory-wide sanctions (as of the Effective Date, Cuba, Iran, North Korea, the Crimea region of Ukraine, and the so-called Donetsk People's Republic and Luhansk People's Republic) (each, a \"Sanctioned Jurisdiction\"); or (c) is headquartered in, organized under the laws of, or owned or controlled from a country or territory in Country Group D:5 of the EAR, including the People’s Republic of China. Customer will not use the Services in transactions involving, or for the benefit of, any Restricted Party or any party located in, ordinarily resident in, or organized under the laws of a Sanctioned Jurisdiction, and Customer maintains written policies, procedures, and controls reasonably designed to ensure compliance with International Trade Laws. Customer will promptly notify Baseten of any change in its jurisdiction of organization, headquarters, or ownership or control that would make any of the foregoing representations inaccurate. Notwithstanding anything contained in this Agreement to the contrary, Baseten reserves the right to immediately suspend or terminate a Customer or this Agreement if Customer uses the Services in connection with a Restricted Party or Sanctioned Jurisdiction, or if any of the foregoing representations is or becomes inaccurate. If Baseten identifies red flags indicating potential noncompliance with International Trade Laws (including End User traffic originating from a Sanctioned Jurisdiction), Customer will, upon Baseten’s reasonable request, provide information reasonably sufficient to demonstrate compliance, and Baseten may exercise its rights under Section 4.5 (Removal Requests) with respect to any violation.",
+      "source": "https://www.baseten.co/terms-and-conditions/",
+      "snapshot_before": "data/snapshots/baseten/terms/2026-12-24.txt",
+      "snapshot_after": "data/snapshots/baseten/terms/2026-12-28.txt"
+    }
+  ]
+}
