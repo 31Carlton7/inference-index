@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "pages": [
     {
       "provider": "together",
@@ -40,8 +40,7 @@
       "provider": "fireworks",
       "page": "privacy",
       "url": "https://fireworks.ai/privacy-policy",
-      "result": "unchanged",
-      "latest": "2026-12-23"
+      "result": "changed"
     },
     {
       "provider": "fireworks",
@@ -96,7 +95,8 @@
       "provider": "groq",
       "page": "trust",
       "url": "https://trust.groq.com/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-28"
     },
     {
       "provider": "groq",
@@ -389,7 +389,8 @@
       "provider": "baseten",
       "page": "terms",
       "url": "https://www.baseten.co/terms-and-conditions/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-28"
     },
     {
       "provider": "baseten",

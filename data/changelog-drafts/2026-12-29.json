@@ -1,0 +1,16 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-29",
+      "provider": "fireworks",
+      "kind": "policy",
+      "field": null,
+      "page": "privacy",
+      "before": "",
+      "after": "Skip to content",
+      "source": "https://fireworks.ai/privacy-policy",
+      "snapshot_before": "data/snapshots/fireworks/privacy/2026-12-23.txt",
+      "snapshot_after": "data/snapshots/fireworks/privacy/2026-12-29.txt"
+    }
+  ]
+}
