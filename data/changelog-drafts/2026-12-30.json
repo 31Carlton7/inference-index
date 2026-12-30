@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-30",
+      "provider": "novita",
+      "kind": "policy",
+      "field": null,
+      "page": "privacy",
+      "before": "",
+      "after": "Token Cost Calculator",
+      "source": "https://novita.ai/legal/privacy-policy",
+      "snapshot_before": "data/snapshots/novita/privacy/2026-12-22.txt",
+      "snapshot_after": "data/snapshots/novita/privacy/2026-12-30.txt"
+    },
+    {
+      "date": "2026-12-30",
+      "provider": "novita",
+      "kind": "policy",
+      "field": null,
+      "page": "terms",
+      "before": "",
+      "after": "Token Cost Calculator",
+      "source": "https://novita.ai/legal/terms-of-service",
+      "snapshot_before": "data/snapshots/novita/terms/2026-12-22.txt",
+      "snapshot_after": "data/snapshots/novita/terms/2026-12-30.txt"
+    }
+  ]
+}
