@@ -1,0 +1,160 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-31",
+      "provider": "fireworks",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "",
+      "after": "Dec 23, 2026Independent Zero Data Retention attestation from Trail of Bits",
+      "source": "https://trust.fireworks.ai/",
+      "snapshot_before": "data/snapshots/fireworks/trust/2026-12-24.txt",
+      "snapshot_after": "data/snapshots/fireworks/trust/2026-12-31.txt"
+    },
+    {
+      "date": "2026-12-31",
+      "provider": "fireworks",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "Dec 23, 2026Independent Zero Data Retention attestation from Trail of Bits",
+      "after": "",
+      "source": "https://trust.fireworks.ai/",
+      "snapshot_before": "data/snapshots/fireworks/trust/2026-12-24.txt",
+      "snapshot_after": "data/snapshots/fireworks/trust/2026-12-31.txt"
+    },
+    {
+      "date": "2026-12-31",
+      "provider": "deepinfra",
+      "kind": "policy",
+      "field": null,
+      "page": "privacy",
+      "before": "By Category\nAutomatic Speech Recognition\nOther\nDecision\nEmbeddings\nReranker\nText Generation\nText To Image\nText To Music\nText To Speech\nText To Video\nWorld Model\nZero Shot Image Classification",
+      "after": "",
+      "source": "https://deepinfra.com/privacy",
+      "snapshot_before": "data/snapshots/deepinfra/privacy/2026-12-11.txt",
+      "snapshot_after": "data/snapshots/deepinfra/privacy/2026-12-31.txt"
+    },
+    {
+      "date": "2026-12-31",
+      "provider": "deepinfra",
+      "kind": "policy",
+      "field": null,
+      "page": "privacy",
+      "before": "By Family\n/Claude\n/DeepSeek\n/Flux\n/Gemini\n/GLM\n/Kimi\n/Llama\n/Mistral\n/Nemotron\n/Qwen\nDocsPricingGPUsSandboxesChatDeepStartDeepClusterBlog\nContact salesLog in\nModels",
+      "after": "By category",
+      "source": "https://deepinfra.com/privacy",
+      "snapshot_before": "data/snapshots/deepinfra/privacy/2026-12-11.txt",
+      "snapshot_after": "data/snapshots/deepinfra/privacy/2026-12-31.txt"
+    },
+    {
+      "date": "2026-12-31",
+      "provider": "deepinfra",
+      "kind": "policy",
+      "field": null,
+      "page": "privacy",
+      "before": "",
+      "after": "By family\nClaude\nDeepSeek\nFlux\nGemini\nGLM\nKimi\nLlama\nMistral\nNemotron\nQwen",
+      "source": "https://deepinfra.com/privacy",
+      "snapshot_before": "data/snapshots/deepinfra/privacy/2026-12-11.txt",
+      "snapshot_after": "data/snapshots/deepinfra/privacy/2026-12-31.txt"
+    },
+    {
+      "date": "2026-12-31",
+      "provider": "deepinfra",
+      "kind": "policy",
+      "field": null,
+      "page": "privacy",
+      "before": "Feedback\nContact sales\nLog in",
+      "after": "Contact salesLog inDashboard",
+      "source": "https://deepinfra.com/privacy",
+      "snapshot_before": "data/snapshots/deepinfra/privacy/2026-12-11.txt",
+      "snapshot_after": "data/snapshots/deepinfra/privacy/2026-12-31.txt"
+    },
+    {
+      "date": "2026-12-31",
+      "provider": "deepinfra",
+      "kind": "policy",
+      "field": null,
+      "page": "privacy",
+      "before": "",
+      "after": "Feedback",
+      "source": "https://deepinfra.com/privacy",
+      "snapshot_before": "data/snapshots/deepinfra/privacy/2026-12-11.txt",
+      "snapshot_after": "data/snapshots/deepinfra/privacy/2026-12-31.txt"
+    },
+    {
+      "date": "2026-12-31",
+      "provider": "deepinfra",
+      "kind": "policy",
+      "field": null,
+      "page": "terms",
+      "before": "By Category\nAutomatic Speech Recognition\nOther\nDecision\nEmbeddings\nReranker\nText Generation\nText To Image\nText To Music\nText To Speech\nText To Video\nWorld Model\nZero Shot Image Classification",
+      "after": "",
+      "source": "https://deepinfra.com/terms",
+      "snapshot_before": "data/snapshots/deepinfra/terms/2026-12-11.txt",
+      "snapshot_after": "data/snapshots/deepinfra/terms/2026-12-31.txt"
+    },
+    {
+      "date": "2026-12-31",
+      "provider": "deepinfra",
+      "kind": "policy",
+      "field": null,
+      "page": "terms",
+      "before": "By Family\n/Claude\n/DeepSeek\n/Flux\n/Gemini\n/GLM\n/Kimi\n/Llama\n/Mistral\n/Nemotron\n/Qwen\nDocsPricingGPUsSandboxesChatDeepStartDeepClusterBlog\nContact salesLog in\nModels",
+      "after": "By category",
+      "source": "https://deepinfra.com/terms",
+      "snapshot_before": "data/snapshots/deepinfra/terms/2026-12-11.txt",
+      "snapshot_after": "data/snapshots/deepinfra/terms/2026-12-31.txt"
+    },
+    {
+      "date": "2026-12-31",
+      "provider": "deepinfra",
+      "kind": "policy",
+      "field": null,
+      "page": "terms",
+      "before": "",
+      "after": "By family\nClaude\nDeepSeek\nFlux\nGemini\nGLM\nKimi\nLlama\nMistral\nNemotron\nQwen",
+      "source": "https://deepinfra.com/terms",
+      "snapshot_before": "data/snapshots/deepinfra/terms/2026-12-11.txt",
+      "snapshot_after": "data/snapshots/deepinfra/terms/2026-12-31.txt"
+    },
+    {
+      "date": "2026-12-31",
+      "provider": "deepinfra",
+      "kind": "policy",
+      "field": null,
+      "page": "terms",
+      "before": "Feedback\nContact sales\nLog in",
+      "after": "Contact salesLog inDashboard",
+      "source": "https://deepinfra.com/terms",
+      "snapshot_before": "data/snapshots/deepinfra/terms/2026-12-11.txt",
+      "snapshot_after": "data/snapshots/deepinfra/terms/2026-12-31.txt"
+    },
+    {
+      "date": "2026-12-31",
+      "provider": "deepinfra",
+      "kind": "policy",
+      "field": null,
+      "page": "terms",
+      "before": "",
+      "after": "Feedback",
+      "source": "https://deepinfra.com/terms",
+      "snapshot_before": "data/snapshots/deepinfra/terms/2026-12-11.txt",
+      "snapshot_after": "data/snapshots/deepinfra/terms/2026-12-31.txt"
+    },
+    {
+      "date": "2026-12-31",
+      "provider": "deepinfra",
+      "kind": "policy",
+      "field": null,
+      "page": "trust",
+      "before": "Endpoint Security Validation",
+      "after": "",
+      "source": "https://trust.deepinfra.com/",
+      "snapshot_before": "data/snapshots/deepinfra/trust/2026-12-21.txt",
+      "snapshot_after": "data/snapshots/deepinfra/trust/2026-12-31.txt"
+    }
+  ]
+}

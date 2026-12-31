@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "pages": [
     {
       "provider": "together",
@@ -61,8 +61,7 @@
       "provider": "fireworks",
       "page": "trust",
       "url": "https://trust.fireworks.ai/",
-      "result": "unchanged",
-      "latest": "2026-12-24"
+      "result": "changed"
     },
     {
       "provider": "fireworks",
@@ -110,8 +109,7 @@
       "provider": "deepinfra",
       "page": "privacy",
       "url": "https://deepinfra.com/privacy",
-      "result": "unchanged",
-      "latest": "2026-12-11"
+      "result": "changed"
     },
     {
       "provider": "deepinfra",
@@ -124,15 +122,13 @@
       "provider": "deepinfra",
       "page": "terms",
       "url": "https://deepinfra.com/terms",
-      "result": "unchanged",
-      "latest": "2026-12-11"
+      "result": "changed"
     },
     {
       "provider": "deepinfra",
       "page": "trust",
       "url": "https://trust.deepinfra.com/",
-      "result": "unchanged",
-      "latest": "2026-12-21"
+      "result": "changed"
     },
     {
       "provider": "deepinfra",
@@ -271,7 +267,8 @@
       "provider": "novita",
       "page": "privacy",
       "url": "https://novita.ai/legal/privacy-policy",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-30"
     },
     {
       "provider": "novita",
@@ -284,7 +281,8 @@
       "provider": "novita",
       "page": "terms",
       "url": "https://novita.ai/legal/terms-of-service",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-30"
     },
     {
       "provider": "novita",
