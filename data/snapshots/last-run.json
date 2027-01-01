@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "pages": [
     {
       "provider": "together",
@@ -40,8 +40,7 @@
       "provider": "fireworks",
       "page": "privacy",
       "url": "https://fireworks.ai/privacy-policy",
-      "result": "unchanged",
-      "latest": "2026-12-29"
+      "result": "changed"
     },
     {
       "provider": "fireworks",
@@ -61,7 +60,8 @@
       "provider": "fireworks",
       "page": "trust",
       "url": "https://trust.fireworks.ai/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-31"
     },
     {
       "provider": "fireworks",
@@ -128,7 +128,8 @@
       "provider": "deepinfra",
       "page": "trust",
       "url": "https://trust.deepinfra.com/",
-      "result": "changed"
+      "result": "unchanged",
+      "latest": "2026-12-31"
     },
     {
       "provider": "deepinfra",
@@ -141,22 +142,20 @@
       "provider": "cerebras",
       "page": "privacy",
       "url": "https://www.cerebras.ai/privacy-policy",
-      "result": "unchanged",
-      "latest": "2026-12-19"
+      "result": "changed"
     },
     {
       "provider": "cerebras",
       "page": "terms",
       "url": "https://www.cerebras.ai/terms-of-service",
-      "result": "unchanged",
-      "latest": "2026-12-19"
+      "result": "changed"
     },
     {
       "provider": "cerebras",
       "page": "trust",
       "url": "https://trust.cerebras.ai/",
-      "result": "unchanged",
-      "latest": "2026-12-18"
+      "result": "unreadable",
+      "reason": "only 1 characters of text"
     },
     {
       "provider": "amazon-bedrock",
@@ -239,8 +238,7 @@
       "provider": "azure-ai-foundry",
       "page": "terms",
       "url": "https://www.microsoft.com/licensing/terms/productoffering/MicrosoftAzure/MCA",
-      "result": "unchanged",
-      "latest": "2026-12-15"
+      "result": "changed"
     },
     {
       "provider": "azure-ai-foundry",
@@ -267,8 +265,7 @@
       "provider": "novita",
       "page": "privacy",
       "url": "https://novita.ai/legal/privacy-policy",
-      "result": "unchanged",
-      "latest": "2026-12-30"
+      "result": "changed"
     },
     {
       "provider": "novita",
@@ -281,8 +278,7 @@
       "provider": "novita",
       "page": "terms",
       "url": "https://novita.ai/legal/terms-of-service",
-      "result": "unchanged",
-      "latest": "2026-12-30"
+      "result": "changed"
     },
     {
       "provider": "novita",
@@ -358,8 +354,7 @@
       "provider": "nebius",
       "page": "trust",
       "url": "https://nebius.com/trust-center",
-      "result": "unchanged",
-      "latest": "2026-12-24"
+      "result": "changed"
     },
     {
       "provider": "nebius",
@@ -372,8 +367,7 @@
       "provider": "baseten",
       "page": "privacy",
       "url": "https://www.baseten.co/privacy-policy/",
-      "result": "unchanged",
-      "latest": "2026-12-24"
+      "result": "changed"
     },
     {
       "provider": "baseten",
@@ -386,8 +380,7 @@
       "provider": "baseten",
       "page": "terms",
       "url": "https://www.baseten.co/terms-and-conditions/",
-      "result": "unchanged",
-      "latest": "2026-12-28"
+      "result": "changed"
     },
     {
       "provider": "baseten",
@@ -449,22 +442,19 @@
       "provider": "cloudflare-workers-ai",
       "page": "terms",
       "url": "https://www.cloudflare.com/service-specific-terms-developer-platform/",
-      "result": "unchanged",
-      "latest": "2026-12-15"
+      "result": "changed"
     },
     {
       "provider": "cloudflare-workers-ai",
       "page": "trust",
       "url": "https://www.cloudflare.com/trust-hub/compliance-resources/",
-      "result": "unchanged",
-      "latest": "2026-12-15"
+      "result": "changed"
     },
     {
       "provider": "cloudflare-workers-ai",
       "page": "subprocessors",
       "url": "https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/",
-      "result": "unchanged",
-      "latest": "2026-12-15"
+      "result": "changed"
     },
     {
       "provider": "parasail",
